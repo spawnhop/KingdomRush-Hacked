@@ -1,0 +1,1748 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXAggregateTarget section */
+		69DD89D9394901D3153CA320 /* ZERO_CHECK */ = {
+			isa = PBXAggregateTarget;
+			buildConfigurationList = D068FDDE6C4D4ADC9494CE9E /* Build configuration list for PBXAggregateTarget "ZERO_CHECK" */;
+			buildPhases = (
+				EA936C21772F90DC7B0AE199 /* Generate CMakeFiles/ZERO_CHECK */,
+			);
+			dependencies = (
+			);
+			name = ZERO_CHECK;
+			productName = ZERO_CHECK;
+		};
+		962EF2ADD5A6969DFC763B97 /* ALL_BUILD */ = {
+			isa = PBXAggregateTarget;
+			buildConfigurationList = B318ADB32EB54C48BEAB6F2B /* Build configuration list for PBXAggregateTarget "ALL_BUILD" */;
+			buildPhases = (
+				7502528905E0BB244FC42240 /* Generate CMakeFiles/ALL_BUILD */,
+			);
+			dependencies = (
+				1FD62F65F5E64B789A307F2E /* PBXTargetDependency */,
+				1C358F6330FF4D329845300D /* PBXTargetDependency */,
+				37D6E0DA714D40188873B5A0 /* PBXTargetDependency */,
+				183BA0C39C1946759507ADDD /* PBXTargetDependency */,
+				BD6E6152FBAB421B904D5488 /* PBXTargetDependency */,
+				26438A47CF0A40259E7D1089 /* PBXTargetDependency */,
+				5A00965EA53A4013B38DD30B /* PBXTargetDependency */,
+				75121C630C8C4659A5146015 /* PBXTargetDependency */,
+				BF3C4085F4EE483E84B58D93 /* PBXTargetDependency */,
+				D625D41D5F984008B255F378 /* PBXTargetDependency */,
+				6D037AEF68ED4F9E9E2CF531 /* PBXTargetDependency */,
+				4261FDF1489C4B449FA64E73 /* PBXTargetDependency */,
+			);
+			name = ALL_BUILD;
+			productName = ALL_BUILD;
+		};
+/* End PBXAggregateTarget section */
+
+/* Begin PBXBuildFile section */
+		04FF210847D44943BFBC50EB /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/poly2tri/sweep/sweep.cc */ = {isa = PBXBuildFile; fileRef = 250789BA62864C8EB03A5ED9 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/poly2tri/sweep/sweep.cc */; };
+		0B20C45CB90C4509B71C900C /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/poly2tri/CMakeLists.txt */ = {isa = PBXBuildFile; fileRef = 98FE445B1E4E472A9CD1AA31 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/poly2tri/CMakeLists.txt */; };
+		0C7B2A005F684E4ABCD18CD2 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/DetourCrowd/DetourPathQueue.cpp */ = {isa = PBXBuildFile; fileRef = 8B23C5E8CA334C098CEB2E4C /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/DetourCrowd/DetourPathQueue.cpp */; };
+		1A25AF5EE8E2405A9C3AD87C /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/empty.cpp */ = {isa = PBXBuildFile; fileRef = 1A91F3EEAE514CEC92409690 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/empty.cpp */; };
+		1A927A3A0B014748BEE7962E /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/DetourTileCache/DetourTileCache.cpp */ = {isa = PBXBuildFile; fileRef = 4CB646A4064D4A3C93CEEDCC /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/DetourTileCache/DetourTileCache.cpp */; };
+		20079C4BD677466F904150CF /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/DetourCrowd/DetourProximityGrid.cpp */ = {isa = PBXBuildFile; fileRef = 8D8D5B3136334F8C87E02752 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/DetourCrowd/DetourProximityGrid.cpp */; };
+		20410954FBBE4EEDA568F0A3 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/Detour/DetourNode.cpp */ = {isa = PBXBuildFile; fileRef = A6DACEF0D1384A6386379B33 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/Detour/DetourNode.cpp */; };
+		38E2FE8013A44F0D801E970B /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/CMakeLists.txt */ = {isa = PBXBuildFile; fileRef = 0D4CBAEB430244BFA211A506 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/CMakeLists.txt */; };
+		3A8941B3CA854E69A28B6CF6 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/unzip/ioapi_mem.cpp */ = {isa = PBXBuildFile; fileRef = 9035D49C36394591BD44282F /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/unzip/ioapi_mem.cpp */; };
+		4506DFA2EFB9415CA73E6B8A /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/unzip/ioapi.cpp */ = {isa = PBXBuildFile; fileRef = 7E209977486344EFAE6C70EC /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/unzip/ioapi.cpp */; };
+		4B74D26392434E71A918585B /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/poly2tri/common/shapes.cc */ = {isa = PBXBuildFile; fileRef = EE3C874E634449228D137225 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/poly2tri/common/shapes.cc */; };
+		4E3C75C01EC04499BD04B7C8 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/DetourCrowd/DetourPathCorridor.cpp */ = {isa = PBXBuildFile; fileRef = EACC2DC58B67493EBD393A5D /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/DetourCrowd/DetourPathCorridor.cpp */; };
+		4EF41FB522ED46D5B81EFA1F /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/edtaa3func/edtaa3func.cpp */ = {isa = PBXBuildFile; fileRef = 3E32D353119E449EA07F3F94 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/edtaa3func/edtaa3func.cpp */; };
+		59E3C3E6F2F6487588BCD538 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/DetourCrowd/DetourCrowd.cpp */ = {isa = PBXBuildFile; fileRef = E9495F76B1E5426D993CB9CA /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/DetourCrowd/DetourCrowd.cpp */; };
+		5FB8C14142294109B87602C1 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/DetourTileCache/DetourTileCacheBuilder.cpp */ = {isa = PBXBuildFile; fileRef = 17540D74EFDA44C5A9704BFA /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/DetourTileCache/DetourTileCacheBuilder.cpp */; };
+		657BA68872F5439DAE2527F9 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/md5/md5.c */ = {isa = PBXBuildFile; fileRef = D4F03684A8F44728B4BB0E5C /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/md5/md5.c */; };
+		6728E07EEA514D59950CCDE8 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/Detour/DetourCommon.cpp */ = {isa = PBXBuildFile; fileRef = F15E478A896F4DCF831847A5 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/Detour/DetourCommon.cpp */; };
+		6BB2C9D2A96549E48CC7BF80 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/Detour/DetourNavMesh.cpp */ = {isa = PBXBuildFile; fileRef = 32A7B201688A4149A187A905 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/Detour/DetourNavMesh.cpp */; };
+		744DE8D5D66C4152AAC17046 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/Detour/DetourAlloc.cpp */ = {isa = PBXBuildFile; fileRef = 36098785AA5F4756B66EFA8A /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/Detour/DetourAlloc.cpp */; };
+		7B341EAACBB040F38264970C /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/edtaa3func/CMakeLists.txt */ = {isa = PBXBuildFile; fileRef = BEB1FD3779FE443198D7E055 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/edtaa3func/CMakeLists.txt */; };
+		85AAB0C4ABED4020B890A0F0 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/ConvertUTF/ConvertUTFWrapper.cpp */ = {isa = PBXBuildFile; fileRef = D1CEB2BE9BD342E2B02016B5 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/ConvertUTF/ConvertUTFWrapper.cpp */; };
+		8D3C581DB2FA46F8B6BF0E47 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/Detour/DetourNavMeshBuilder.cpp */ = {isa = PBXBuildFile; fileRef = 76DD2F7D6D734D8BAD9F6A2D /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/Detour/DetourNavMeshBuilder.cpp */; };
+		9059467A59B14481A7A73EA5 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/ConvertUTF/ConvertUTF.c */ = {isa = PBXBuildFile; fileRef = 0708E9228D37444A99D4EAB2 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/ConvertUTF/ConvertUTF.c */; };
+		90BC6679E77C482480ABD13B /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/xxtea/CMakeLists.txt */ = {isa = PBXBuildFile; fileRef = 3C3A7DDB09C84956ADF9BA2E /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/xxtea/CMakeLists.txt */; };
+		98EF9B77C8444B638EE83037 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/clipper/clipper.cpp */ = {isa = PBXBuildFile; fileRef = F984F148809E440A8D9E77F2 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/clipper/clipper.cpp */; };
+		99F3C0894D9244DDA2430AEE /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/tinyxml2/tinyxml2.cpp */ = {isa = PBXBuildFile; fileRef = 31B1F125ECFA438FA3A49A10 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/tinyxml2/tinyxml2.cpp */; };
+		9AA13F0C36EB456E907ADC04 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/fastlz/fastlz.c */ = {isa = PBXBuildFile; fileRef = DC503DAF5D5449218E138EBC /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/fastlz/fastlz.c */; };
+		A33327D2009F4BB58863286C /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/ConvertUTF/CMakeLists.txt */ = {isa = PBXBuildFile; fileRef = 5302553EC8DC462C98551537 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/ConvertUTF/CMakeLists.txt */; };
+		B94162B27A144AD2BB1CB7D6 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/xxhash/CMakeLists.txt */ = {isa = PBXBuildFile; fileRef = FE7E7ED0374E475FB7086228 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/xxhash/CMakeLists.txt */; };
+		BCFE89E605874F3AA6F74D52 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/clipper/CMakeLists.txt */ = {isa = PBXBuildFile; fileRef = 77E01B2C62BA47F2B4792398 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/clipper/CMakeLists.txt */; };
+		BD77D3168F5C42E9B3BE543F /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/DetourCrowd/DetourObstacleAvoidance.cpp */ = {isa = PBXBuildFile; fileRef = 8DC6818361514C288DB14C1C /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/DetourCrowd/DetourObstacleAvoidance.cpp */; };
+		BEB082EC7E33442C83929E7C /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/poly2tri/sweep/cdt.cc */ = {isa = PBXBuildFile; fileRef = AD1D033AB2A34F6983871E39 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/poly2tri/sweep/cdt.cc */; };
+		C3890C275CD24AFD9E3847BA /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/xxhash/xxhash.c */ = {isa = PBXBuildFile; fileRef = 129338DC1F0D41B0984D54AB /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/xxhash/xxhash.c */; };
+		C6E2D0809D6D46E78DC78BE0 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/DetourCrowd/DetourLocalBoundary.cpp */ = {isa = PBXBuildFile; fileRef = 945B355B4F814B8D85B82D3A /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/DetourCrowd/DetourLocalBoundary.cpp */; };
+		C7E5A6B25C5D44C4A7E46256 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/CMakeLists.txt */ = {isa = PBXBuildFile; fileRef = BD5A8F94D6354CB7A10CC0A0 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/CMakeLists.txt */; };
+		C92BF3793EA045E19D2B8C74 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/xxtea/xxtea.cpp */ = {isa = PBXBuildFile; fileRef = 9D3ECB26B0D84DFA91652CD7 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/xxtea/xxtea.cpp */; };
+		CB5B08709FE341BF86831813 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/unzip/CMakeLists.txt */ = {isa = PBXBuildFile; fileRef = 2856B3D464EE4355856A2090 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/unzip/CMakeLists.txt */; };
+		CD77791F6C8B4641A02432F5 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/md5/CMakeLists.txt */ = {isa = PBXBuildFile; fileRef = D1378B46BBDE476A8BBC0FD0 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/md5/CMakeLists.txt */; };
+		DA532B7E8FC040A899834D9D /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/poly2tri/sweep/sweep_context.cc */ = {isa = PBXBuildFile; fileRef = 0B4A65F0A62042C5A36B78AF /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/poly2tri/sweep/sweep_context.cc */; };
+		DA87217B43DB42F784ACE11E /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/DebugUtils/DetourDebugDraw.cpp */ = {isa = PBXBuildFile; fileRef = 7C3455D3760242D396DE746B /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/DebugUtils/DetourDebugDraw.cpp */; };
+		DAD07C177F0B4F1788C1871E /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/tinyxml2/CMakeLists.txt */ = {isa = PBXBuildFile; fileRef = BEC7F818CCAC4F5CB638D6B2 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/tinyxml2/CMakeLists.txt */; };
+		F0654A41F67B4A9AA559172B /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/Detour/DetourNavMeshQuery.cpp */ = {isa = PBXBuildFile; fileRef = FBB8FC2960D04D9B9E33E025 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/Detour/DetourNavMeshQuery.cpp */; };
+		F07F8FADC35F4A9189393B83 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/unzip/unzip.cpp */ = {isa = PBXBuildFile; fileRef = 7D30CA212A6A4D689719A738 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/unzip/unzip.cpp */; };
+		F390F13A855B495999ABB030 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/DebugUtils/DebugDraw.cpp */ = {isa = PBXBuildFile; fileRef = 9D673455831D4419A2064AFE /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/DebugUtils/DebugDraw.cpp */; };
+		F6DD30F3A428495AA701ECBB /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/poly2tri/sweep/advancing_front.cc */ = {isa = PBXBuildFile; fileRef = A5A0C619F5CB46EBA39180D7 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/poly2tri/sweep/advancing_front.cc */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXBuildStyle section */
+		382B78BCCC1445CBA1EA72C8 /* Debug */ = {
+			isa = PBXBuildStyle;
+			buildSettings = {
+				COPY_PHASE_STRIP = NO;
+			};
+			name = Debug;
+		};
+/* End PBXBuildStyle section */
+
+/* Begin PBXContainerItemProxy section */
+		066E175ED725459BBD27AF9F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 093C863F4BD14CA2B4B3DBF0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 31B3C7B34585BD2F2CB4D762;
+			remoteInfo = ext_xxhash;
+		};
+		16034FDE95954EF7B7E36F03 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 093C863F4BD14CA2B4B3DBF0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 31B3C7B34585BD2F2CB4D762;
+			remoteInfo = ext_xxhash;
+		};
+		20677D26944349F9AFB36A2C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 093C863F4BD14CA2B4B3DBF0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 9CD6D081848BA1EB18BC0C1C;
+			remoteInfo = ext_edtaa3func;
+		};
+		29EE7EC78A184653A752504D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 093C863F4BD14CA2B4B3DBF0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B13BEB4DD4C50FD70F9F512F;
+			remoteInfo = ext_md5;
+		};
+		2E1DA4AA475C4F1EA7005CFA /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 093C863F4BD14CA2B4B3DBF0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 69DD89D9394901D3153CA320;
+			remoteInfo = ZERO_CHECK;
+		};
+		429B32094915494086C6A28B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 093C863F4BD14CA2B4B3DBF0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = CD034CFDD7A5A34584FC30DC;
+			remoteInfo = external;
+		};
+		45494A4154B846DF99760AAF /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 093C863F4BD14CA2B4B3DBF0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 414F2B58E7CBA7FA46DB19BE;
+			remoteInfo = ext_convertUTF;
+		};
+		4A605DDE1D0E4E7F9B90ABAA /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 093C863F4BD14CA2B4B3DBF0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D6003CEABEAD5087E4109F66;
+			remoteInfo = ext_clipper;
+		};
+		4AB3082065674B50BC5E4AE0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 093C863F4BD14CA2B4B3DBF0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 860C3A18EDCDA7C5DDA89860;
+			remoteInfo = ext_poly2tri;
+		};
+		51A0C0C4A6BD45E48FF012C1 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 093C863F4BD14CA2B4B3DBF0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F4D8AC35C5608592A5C8194D;
+			remoteInfo = ext_xxtea;
+		};
+		585D663A063E451AB7C246A2 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 093C863F4BD14CA2B4B3DBF0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B13BEB4DD4C50FD70F9F512F;
+			remoteInfo = ext_md5;
+		};
+		5E66DD8151A14BD9A8E9B0E5 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 093C863F4BD14CA2B4B3DBF0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F4D8AC35C5608592A5C8194D;
+			remoteInfo = ext_xxtea;
+		};
+		732C45DE39EE449C9F385CCC /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 093C863F4BD14CA2B4B3DBF0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 26FE290B31B4B2AFC12A488F;
+			remoteInfo = ext_recast;
+		};
+		8F53A9ADEB2D4F04856EFBAB /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 093C863F4BD14CA2B4B3DBF0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 860C3A18EDCDA7C5DDA89860;
+			remoteInfo = ext_poly2tri;
+		};
+		9B58D3323C4A4C329545369B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 093C863F4BD14CA2B4B3DBF0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 11BE48264AD8CE749B9BF620;
+			remoteInfo = ext_unzip;
+		};
+		9CAA9CCFC36E4164A97ACCD2 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 093C863F4BD14CA2B4B3DBF0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 69DD89D9394901D3153CA320;
+			remoteInfo = ZERO_CHECK;
+		};
+		A0728ABB18874377B6A76BE1 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 093C863F4BD14CA2B4B3DBF0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FBBE7F22798A416F1D1EDD9C;
+			remoteInfo = ext_tinyxml2;
+		};
+		A1D045184E904E9A8E78ED46 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 093C863F4BD14CA2B4B3DBF0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FBBE7F22798A416F1D1EDD9C;
+			remoteInfo = ext_tinyxml2;
+		};
+		A4B5875ADE854FD78B4EF13D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 093C863F4BD14CA2B4B3DBF0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D6003CEABEAD5087E4109F66;
+			remoteInfo = ext_clipper;
+		};
+		B55BB7EA220B46F9BAEC9344 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 093C863F4BD14CA2B4B3DBF0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 11BE48264AD8CE749B9BF620;
+			remoteInfo = ext_unzip;
+		};
+		E70C37DC176947E9923233D0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 093C863F4BD14CA2B4B3DBF0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 26FE290B31B4B2AFC12A488F;
+			remoteInfo = ext_recast;
+		};
+		F44CCBD3BD774B39B821EC18 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 093C863F4BD14CA2B4B3DBF0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 414F2B58E7CBA7FA46DB19BE;
+			remoteInfo = ext_convertUTF;
+		};
+		F59BB81237AF4E0AA1A561E3 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 093C863F4BD14CA2B4B3DBF0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 9CD6D081848BA1EB18BC0C1C;
+			remoteInfo = ext_edtaa3func;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0221A09AA260470BA26D6849 /* external */ = {isa = PBXFileReference; explicitFileType = archive.ar; path = libexternal.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		0708E9228D37444A99D4EAB2 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/ConvertUTF/ConvertUTF.c */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.c; fileEncoding = 4; name = ConvertUTF.c; path = ConvertUTF/ConvertUTF.c; sourceTree = SOURCE_ROOT; };
+		0B4A65F0A62042C5A36B78AF /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/poly2tri/sweep/sweep_context.cc */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = sweep_context.cc; path = poly2tri/sweep/sweep_context.cc; sourceTree = SOURCE_ROOT; };
+		0D4CBAEB430244BFA211A506 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/CMakeLists.txt */ = {isa = PBXFileReference; explicitFileType = sourcecode.text; fileEncoding = 4; name = CMakeLists.txt; path = recast/CMakeLists.txt; sourceTree = SOURCE_ROOT; };
+		129338DC1F0D41B0984D54AB /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/xxhash/xxhash.c */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.c; fileEncoding = 4; name = xxhash.c; path = xxhash/xxhash.c; sourceTree = SOURCE_ROOT; };
+		17540D74EFDA44C5A9704BFA /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/DetourTileCache/DetourTileCacheBuilder.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = DetourTileCacheBuilder.cpp; path = recast/DetourTileCache/DetourTileCacheBuilder.cpp; sourceTree = SOURCE_ROOT; };
+		1A91F3EEAE514CEC92409690 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/empty.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = empty.cpp; path = empty.cpp; sourceTree = SOURCE_ROOT; };
+		1EA9184B57E14B30A1F6B17E /* ext_tinyxml2 */ = {isa = PBXFileReference; explicitFileType = archive.ar; path = libext_tinyxml2.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		1F5F522D0D654847B131D836 /* ext_poly2tri */ = {isa = PBXFileReference; explicitFileType = archive.ar; path = libext_poly2tri.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		250789BA62864C8EB03A5ED9 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/poly2tri/sweep/sweep.cc */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = sweep.cc; path = poly2tri/sweep/sweep.cc; sourceTree = SOURCE_ROOT; };
+		2856B3D464EE4355856A2090 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/unzip/CMakeLists.txt */ = {isa = PBXFileReference; explicitFileType = sourcecode.text; fileEncoding = 4; name = CMakeLists.txt; path = unzip/CMakeLists.txt; sourceTree = SOURCE_ROOT; };
+		31B1F125ECFA438FA3A49A10 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/tinyxml2/tinyxml2.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = tinyxml2.cpp; path = tinyxml2/tinyxml2.cpp; sourceTree = SOURCE_ROOT; };
+		32A7B201688A4149A187A905 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/Detour/DetourNavMesh.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = DetourNavMesh.cpp; path = recast/Detour/DetourNavMesh.cpp; sourceTree = SOURCE_ROOT; };
+		36098785AA5F4756B66EFA8A /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/Detour/DetourAlloc.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = DetourAlloc.cpp; path = recast/Detour/DetourAlloc.cpp; sourceTree = SOURCE_ROOT; };
+		3C3A7DDB09C84956ADF9BA2E /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/xxtea/CMakeLists.txt */ = {isa = PBXFileReference; explicitFileType = sourcecode.text; fileEncoding = 4; name = CMakeLists.txt; path = xxtea/CMakeLists.txt; sourceTree = SOURCE_ROOT; };
+		3E32D353119E449EA07F3F94 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/edtaa3func/edtaa3func.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = edtaa3func.cpp; path = edtaa3func/edtaa3func.cpp; sourceTree = SOURCE_ROOT; };
+		4CB646A4064D4A3C93CEEDCC /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/DetourTileCache/DetourTileCache.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = DetourTileCache.cpp; path = recast/DetourTileCache/DetourTileCache.cpp; sourceTree = SOURCE_ROOT; };
+		4E5BC173B38147C49ADDF17C /* ext_edtaa3func */ = {isa = PBXFileReference; explicitFileType = archive.ar; path = libext_edtaa3func.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		5302553EC8DC462C98551537 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/ConvertUTF/CMakeLists.txt */ = {isa = PBXFileReference; explicitFileType = sourcecode.text; fileEncoding = 4; name = CMakeLists.txt; path = ConvertUTF/CMakeLists.txt; sourceTree = SOURCE_ROOT; };
+		534CBD604EF844E9B1C138D6 /* ext_clipper */ = {isa = PBXFileReference; explicitFileType = archive.ar; path = libext_clipper.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		587E6FBC68044CD8B4B45059 /* ext_xxhash */ = {isa = PBXFileReference; explicitFileType = archive.ar; path = libext_xxhash.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		74323827904A4BB6B6246EBD /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/CMakeLists.txt */ = {isa = PBXFileReference; explicitFileType = sourcecode.text; fileEncoding = 4; name = CMakeLists.txt; path = CMakeLists.txt; sourceTree = SOURCE_ROOT; };
+		76DD2F7D6D734D8BAD9F6A2D /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/Detour/DetourNavMeshBuilder.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = DetourNavMeshBuilder.cpp; path = recast/Detour/DetourNavMeshBuilder.cpp; sourceTree = SOURCE_ROOT; };
+		77E01B2C62BA47F2B4792398 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/clipper/CMakeLists.txt */ = {isa = PBXFileReference; explicitFileType = sourcecode.text; fileEncoding = 4; name = CMakeLists.txt; path = clipper/CMakeLists.txt; sourceTree = SOURCE_ROOT; };
+		7C3455D3760242D396DE746B /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/DebugUtils/DetourDebugDraw.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = DetourDebugDraw.cpp; path = recast/DebugUtils/DetourDebugDraw.cpp; sourceTree = SOURCE_ROOT; };
+		7D30CA212A6A4D689719A738 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/unzip/unzip.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = unzip.cpp; path = unzip/unzip.cpp; sourceTree = SOURCE_ROOT; };
+		7E209977486344EFAE6C70EC /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/unzip/ioapi.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = ioapi.cpp; path = unzip/ioapi.cpp; sourceTree = SOURCE_ROOT; };
+		7F9ECE12963F42CB8DB2DDE4 /* ext_convertUTF */ = {isa = PBXFileReference; explicitFileType = archive.ar; path = libext_convertUTF.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		8B23C5E8CA334C098CEB2E4C /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/DetourCrowd/DetourPathQueue.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = DetourPathQueue.cpp; path = recast/DetourCrowd/DetourPathQueue.cpp; sourceTree = SOURCE_ROOT; };
+		8D8D5B3136334F8C87E02752 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/DetourCrowd/DetourProximityGrid.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = DetourProximityGrid.cpp; path = recast/DetourCrowd/DetourProximityGrid.cpp; sourceTree = SOURCE_ROOT; };
+		8DC6818361514C288DB14C1C /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/DetourCrowd/DetourObstacleAvoidance.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = DetourObstacleAvoidance.cpp; path = recast/DetourCrowd/DetourObstacleAvoidance.cpp; sourceTree = SOURCE_ROOT; };
+		9035D49C36394591BD44282F /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/unzip/ioapi_mem.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = ioapi_mem.cpp; path = unzip/ioapi_mem.cpp; sourceTree = SOURCE_ROOT; };
+		93E247CA71D84E2DBC888654 /* ext_unzip */ = {isa = PBXFileReference; explicitFileType = archive.ar; path = libext_unzip.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		945B355B4F814B8D85B82D3A /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/DetourCrowd/DetourLocalBoundary.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = DetourLocalBoundary.cpp; path = recast/DetourCrowd/DetourLocalBoundary.cpp; sourceTree = SOURCE_ROOT; };
+		98FE445B1E4E472A9CD1AA31 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/poly2tri/CMakeLists.txt */ = {isa = PBXFileReference; explicitFileType = sourcecode.text; fileEncoding = 4; name = CMakeLists.txt; path = poly2tri/CMakeLists.txt; sourceTree = SOURCE_ROOT; };
+		9D3ECB26B0D84DFA91652CD7 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/xxtea/xxtea.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = xxtea.cpp; path = xxtea/xxtea.cpp; sourceTree = SOURCE_ROOT; };
+		9D673455831D4419A2064AFE /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/DebugUtils/DebugDraw.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = DebugDraw.cpp; path = recast/DebugUtils/DebugDraw.cpp; sourceTree = SOURCE_ROOT; };
+		9D802349CD694CBBAFB04400 /* ext_xxtea */ = {isa = PBXFileReference; explicitFileType = archive.ar; path = libext_xxtea.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		9F872E9EB78D46AF9B4E27F4 /* ext_recast */ = {isa = PBXFileReference; explicitFileType = archive.ar; path = libext_recast.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		A5A0C619F5CB46EBA39180D7 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/poly2tri/sweep/advancing_front.cc */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = advancing_front.cc; path = poly2tri/sweep/advancing_front.cc; sourceTree = SOURCE_ROOT; };
+		A6DACEF0D1384A6386379B33 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/Detour/DetourNode.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = DetourNode.cpp; path = recast/Detour/DetourNode.cpp; sourceTree = SOURCE_ROOT; };
+		AD1D033AB2A34F6983871E39 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/poly2tri/sweep/cdt.cc */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = cdt.cc; path = poly2tri/sweep/cdt.cc; sourceTree = SOURCE_ROOT; };
+		BD5A8F94D6354CB7A10CC0A0 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/CMakeLists.txt */ = {isa = PBXFileReference; explicitFileType = sourcecode.text; fileEncoding = 4; name = CMakeLists.txt; path = CMakeLists.txt; sourceTree = SOURCE_ROOT; };
+		BEB1FD3779FE443198D7E055 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/edtaa3func/CMakeLists.txt */ = {isa = PBXFileReference; explicitFileType = sourcecode.text; fileEncoding = 4; name = CMakeLists.txt; path = edtaa3func/CMakeLists.txt; sourceTree = SOURCE_ROOT; };
+		BEC7F818CCAC4F5CB638D6B2 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/tinyxml2/CMakeLists.txt */ = {isa = PBXFileReference; explicitFileType = sourcecode.text; fileEncoding = 4; name = CMakeLists.txt; path = tinyxml2/CMakeLists.txt; sourceTree = SOURCE_ROOT; };
+		CA697168BF684F8DA1BCF5AC /* ext_md5 */ = {isa = PBXFileReference; explicitFileType = archive.ar; path = libext_md5.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		D1378B46BBDE476A8BBC0FD0 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/md5/CMakeLists.txt */ = {isa = PBXFileReference; explicitFileType = sourcecode.text; fileEncoding = 4; name = CMakeLists.txt; path = md5/CMakeLists.txt; sourceTree = SOURCE_ROOT; };
+		D1CEB2BE9BD342E2B02016B5 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/ConvertUTF/ConvertUTFWrapper.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = ConvertUTFWrapper.cpp; path = ConvertUTF/ConvertUTFWrapper.cpp; sourceTree = SOURCE_ROOT; };
+		D4F03684A8F44728B4BB0E5C /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/md5/md5.c */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.c; fileEncoding = 4; name = md5.c; path = md5/md5.c; sourceTree = SOURCE_ROOT; };
+		DC503DAF5D5449218E138EBC /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/fastlz/fastlz.c */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.c; fileEncoding = 4; name = fastlz.c; path = recast/fastlz/fastlz.c; sourceTree = SOURCE_ROOT; };
+		E9495F76B1E5426D993CB9CA /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/DetourCrowd/DetourCrowd.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = DetourCrowd.cpp; path = recast/DetourCrowd/DetourCrowd.cpp; sourceTree = SOURCE_ROOT; };
+		EACC2DC58B67493EBD393A5D /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/DetourCrowd/DetourPathCorridor.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = DetourPathCorridor.cpp; path = recast/DetourCrowd/DetourPathCorridor.cpp; sourceTree = SOURCE_ROOT; };
+		EE3C874E634449228D137225 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/poly2tri/common/shapes.cc */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = shapes.cc; path = poly2tri/common/shapes.cc; sourceTree = SOURCE_ROOT; };
+		F15E478A896F4DCF831847A5 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/Detour/DetourCommon.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = DetourCommon.cpp; path = recast/Detour/DetourCommon.cpp; sourceTree = SOURCE_ROOT; };
+		F984F148809E440A8D9E77F2 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/clipper/clipper.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = clipper.cpp; path = clipper/clipper.cpp; sourceTree = SOURCE_ROOT; };
+		FBB8FC2960D04D9B9E33E025 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/Detour/DetourNavMeshQuery.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = DetourNavMeshQuery.cpp; path = recast/Detour/DetourNavMeshQuery.cpp; sourceTree = SOURCE_ROOT; };
+		FE7E7ED0374E475FB7086228 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/xxhash/CMakeLists.txt */ = {isa = PBXFileReference; explicitFileType = sourcecode.text; fileEncoding = 4; name = CMakeLists.txt; path = xxhash/CMakeLists.txt; sourceTree = SOURCE_ROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		0CD0784A15C34547855C93F9 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		24DE0CEFBC20452DA3D52715 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3B964C8780A54C37970E5E3E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3C7A722F2F7A4CEBB60698FA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4A6715F6B71D45DA806A0419 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5DB4677AA4154EE98586C648 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6D0068371C50493C907B3AE2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7220371F7DA54E5C82991827 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8FD194026FEE4E11BDF96C11 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		966EA2543DF842C39C4B1975 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9C819A7F4F134B7EAC5628F4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		03D1F51CB6674A9ABC8A0B4C /* ext_xxtea */ = {
+			isa = PBXGroup;
+			children = (
+				380397D1FBD541CBBC159D8C /* Source Files */,
+				3C3A7DDB09C84956ADF9BA2E /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/xxtea/CMakeLists.txt */,
+			);
+			name = ext_xxtea;
+			sourceTree = "<group>";
+		};
+		04187AE04EAE480B92054BAF /* Source Files */ = {
+			isa = PBXGroup;
+			children = (
+				7E209977486344EFAE6C70EC /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/unzip/ioapi.cpp */,
+				9035D49C36394591BD44282F /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/unzip/ioapi_mem.cpp */,
+				7D30CA212A6A4D689719A738 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/unzip/unzip.cpp */,
+			);
+			name = "Source Files";
+			sourceTree = "<group>";
+		};
+		0C39D6F13ECF4D8CA4CBDBEB /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		11F4008CA6924970B16990E8 /* external */ = {
+			isa = PBXGroup;
+			children = (
+				3E621F3961754B8F835A069C /* Source Files */,
+				BD5A8F94D6354CB7A10CC0A0 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/CMakeLists.txt */,
+			);
+			name = external;
+			sourceTree = "<group>";
+		};
+		26DB5CE3292D4190AFD115DC = {
+			isa = PBXGroup;
+			children = (
+				A5CA538870094A29AC2842E6 /* ALL_BUILD */,
+				656DE1EDE0C643C8A1B5D47C /* External */,
+				C164D43F9C7349C1BEBDB96D /* Products */,
+				0C39D6F13ECF4D8CA4CBDBEB /* Frameworks */,
+				40F215422D8D4B30A07BFC83 /* Resources */,
+			);
+			sourceTree = "<group>";
+		};
+		352C6628B04A4485A9329FF7 /* ext_unzip */ = {
+			isa = PBXGroup;
+			children = (
+				04187AE04EAE480B92054BAF /* Source Files */,
+				2856B3D464EE4355856A2090 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/unzip/CMakeLists.txt */,
+			);
+			name = ext_unzip;
+			sourceTree = "<group>";
+		};
+		380397D1FBD541CBBC159D8C /* Source Files */ = {
+			isa = PBXGroup;
+			children = (
+				9D3ECB26B0D84DFA91652CD7 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/xxtea/xxtea.cpp */,
+			);
+			name = "Source Files";
+			sourceTree = "<group>";
+		};
+		3E621F3961754B8F835A069C /* Source Files */ = {
+			isa = PBXGroup;
+			children = (
+				1A91F3EEAE514CEC92409690 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/empty.cpp */,
+			);
+			name = "Source Files";
+			sourceTree = "<group>";
+		};
+		40F215422D8D4B30A07BFC83 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		41381EAAD6004BB3968AE4ED /* ext_recast */ = {
+			isa = PBXGroup;
+			children = (
+				DCC5D3CBF6E84163852F86E1 /* Source Files */,
+				0D4CBAEB430244BFA211A506 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/CMakeLists.txt */,
+			);
+			name = ext_recast;
+			sourceTree = "<group>";
+		};
+		4B7BF07A71B143D5B065CA63 /* Source Files */ = {
+			isa = PBXGroup;
+			children = (
+				F984F148809E440A8D9E77F2 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/clipper/clipper.cpp */,
+			);
+			name = "Source Files";
+			sourceTree = "<group>";
+		};
+		5147B1BD903242878E768DB6 /* Source Files */ = {
+			isa = PBXGroup;
+			children = (
+				129338DC1F0D41B0984D54AB /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/xxhash/xxhash.c */,
+			);
+			name = "Source Files";
+			sourceTree = "<group>";
+		};
+		5A1BC58857094B4EBFCDF94A /* ext_edtaa3func */ = {
+			isa = PBXGroup;
+			children = (
+				B78CBF8698904FBC8B0902CF /* Source Files */,
+				BEB1FD3779FE443198D7E055 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/edtaa3func/CMakeLists.txt */,
+			);
+			name = ext_edtaa3func;
+			sourceTree = "<group>";
+		};
+		656DE1EDE0C643C8A1B5D47C /* External */ = {
+			isa = PBXGroup;
+			children = (
+				A2AF5E955964435A96E844C9 /* ext_clipper */,
+				BED0BE1EF74545B1ACC2BD69 /* ext_convertUTF */,
+				5A1BC58857094B4EBFCDF94A /* ext_edtaa3func */,
+				E46F3DC306D44A88B9B353FA /* ext_md5 */,
+				E29EDFBF373F41D8AFC1AEF9 /* ext_poly2tri */,
+				41381EAAD6004BB3968AE4ED /* ext_recast */,
+				D2777E7D1FCA4F13B02285C4 /* ext_tinyxml2 */,
+				352C6628B04A4485A9329FF7 /* ext_unzip */,
+				D0CBCBB75E1748C7A5EAB60A /* ext_xxhash */,
+				03D1F51CB6674A9ABC8A0B4C /* ext_xxtea */,
+				11F4008CA6924970B16990E8 /* external */,
+			);
+			name = External;
+			sourceTree = "<group>";
+		};
+		9C8E151046734940B42424BB /* Source Files */ = {
+			isa = PBXGroup;
+			children = (
+				EE3C874E634449228D137225 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/poly2tri/common/shapes.cc */,
+				A5A0C619F5CB46EBA39180D7 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/poly2tri/sweep/advancing_front.cc */,
+				AD1D033AB2A34F6983871E39 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/poly2tri/sweep/cdt.cc */,
+				250789BA62864C8EB03A5ED9 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/poly2tri/sweep/sweep.cc */,
+				0B4A65F0A62042C5A36B78AF /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/poly2tri/sweep/sweep_context.cc */,
+			);
+			name = "Source Files";
+			sourceTree = "<group>";
+		};
+		A2AF5E955964435A96E844C9 /* ext_clipper */ = {
+			isa = PBXGroup;
+			children = (
+				4B7BF07A71B143D5B065CA63 /* Source Files */,
+				77E01B2C62BA47F2B4792398 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/clipper/CMakeLists.txt */,
+			);
+			name = ext_clipper;
+			sourceTree = "<group>";
+		};
+		A36860E32B574501871C61EC /* Source Files */ = {
+			isa = PBXGroup;
+			children = (
+				31B1F125ECFA438FA3A49A10 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/tinyxml2/tinyxml2.cpp */,
+			);
+			name = "Source Files";
+			sourceTree = "<group>";
+		};
+		A5CA538870094A29AC2842E6 /* ALL_BUILD */ = {
+			isa = PBXGroup;
+			children = (
+				B67F8325ECE94728B628791C /* CMake Rules */,
+				74323827904A4BB6B6246EBD /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/CMakeLists.txt */,
+			);
+			name = ALL_BUILD;
+			sourceTree = "<group>";
+		};
+		B67F8325ECE94728B628791C /* CMake Rules */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = "CMake Rules";
+			sourceTree = "<group>";
+		};
+		B78CBF8698904FBC8B0902CF /* Source Files */ = {
+			isa = PBXGroup;
+			children = (
+				3E32D353119E449EA07F3F94 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/edtaa3func/edtaa3func.cpp */,
+			);
+			name = "Source Files";
+			sourceTree = "<group>";
+		};
+		BED0BE1EF74545B1ACC2BD69 /* ext_convertUTF */ = {
+			isa = PBXGroup;
+			children = (
+				DE4528DABA13473D9EA0C13E /* Source Files */,
+				5302553EC8DC462C98551537 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/ConvertUTF/CMakeLists.txt */,
+			);
+			name = ext_convertUTF;
+			sourceTree = "<group>";
+		};
+		C164D43F9C7349C1BEBDB96D /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				534CBD604EF844E9B1C138D6 /* ext_clipper */,
+				7F9ECE12963F42CB8DB2DDE4 /* ext_convertUTF */,
+				4E5BC173B38147C49ADDF17C /* ext_edtaa3func */,
+				CA697168BF684F8DA1BCF5AC /* ext_md5 */,
+				1F5F522D0D654847B131D836 /* ext_poly2tri */,
+				9F872E9EB78D46AF9B4E27F4 /* ext_recast */,
+				1EA9184B57E14B30A1F6B17E /* ext_tinyxml2 */,
+				93E247CA71D84E2DBC888654 /* ext_unzip */,
+				587E6FBC68044CD8B4B45059 /* ext_xxhash */,
+				9D802349CD694CBBAFB04400 /* ext_xxtea */,
+				0221A09AA260470BA26D6849 /* external */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D0CBCBB75E1748C7A5EAB60A /* ext_xxhash */ = {
+			isa = PBXGroup;
+			children = (
+				5147B1BD903242878E768DB6 /* Source Files */,
+				FE7E7ED0374E475FB7086228 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/xxhash/CMakeLists.txt */,
+			);
+			name = ext_xxhash;
+			sourceTree = "<group>";
+		};
+		D2777E7D1FCA4F13B02285C4 /* ext_tinyxml2 */ = {
+			isa = PBXGroup;
+			children = (
+				A36860E32B574501871C61EC /* Source Files */,
+				BEC7F818CCAC4F5CB638D6B2 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/tinyxml2/CMakeLists.txt */,
+			);
+			name = ext_tinyxml2;
+			sourceTree = "<group>";
+		};
+		DCC5D3CBF6E84163852F86E1 /* Source Files */ = {
+			isa = PBXGroup;
+			children = (
+				9D673455831D4419A2064AFE /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/DebugUtils/DebugDraw.cpp */,
+				7C3455D3760242D396DE746B /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/DebugUtils/DetourDebugDraw.cpp */,
+				36098785AA5F4756B66EFA8A /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/Detour/DetourAlloc.cpp */,
+				F15E478A896F4DCF831847A5 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/Detour/DetourCommon.cpp */,
+				32A7B201688A4149A187A905 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/Detour/DetourNavMesh.cpp */,
+				76DD2F7D6D734D8BAD9F6A2D /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/Detour/DetourNavMeshBuilder.cpp */,
+				FBB8FC2960D04D9B9E33E025 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/Detour/DetourNavMeshQuery.cpp */,
+				A6DACEF0D1384A6386379B33 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/Detour/DetourNode.cpp */,
+				E9495F76B1E5426D993CB9CA /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/DetourCrowd/DetourCrowd.cpp */,
+				945B355B4F814B8D85B82D3A /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/DetourCrowd/DetourLocalBoundary.cpp */,
+				8DC6818361514C288DB14C1C /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/DetourCrowd/DetourObstacleAvoidance.cpp */,
+				EACC2DC58B67493EBD393A5D /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/DetourCrowd/DetourPathCorridor.cpp */,
+				8B23C5E8CA334C098CEB2E4C /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/DetourCrowd/DetourPathQueue.cpp */,
+				8D8D5B3136334F8C87E02752 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/DetourCrowd/DetourProximityGrid.cpp */,
+				4CB646A4064D4A3C93CEEDCC /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/DetourTileCache/DetourTileCache.cpp */,
+				17540D74EFDA44C5A9704BFA /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/DetourTileCache/DetourTileCacheBuilder.cpp */,
+				DC503DAF5D5449218E138EBC /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/fastlz/fastlz.c */,
+			);
+			name = "Source Files";
+			sourceTree = "<group>";
+		};
+		DE4528DABA13473D9EA0C13E /* Source Files */ = {
+			isa = PBXGroup;
+			children = (
+				0708E9228D37444A99D4EAB2 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/ConvertUTF/ConvertUTF.c */,
+				D1CEB2BE9BD342E2B02016B5 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/ConvertUTF/ConvertUTFWrapper.cpp */,
+			);
+			name = "Source Files";
+			sourceTree = "<group>";
+		};
+		E29EDFBF373F41D8AFC1AEF9 /* ext_poly2tri */ = {
+			isa = PBXGroup;
+			children = (
+				9C8E151046734940B42424BB /* Source Files */,
+				98FE445B1E4E472A9CD1AA31 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/poly2tri/CMakeLists.txt */,
+			);
+			name = ext_poly2tri;
+			sourceTree = "<group>";
+		};
+		E46F3DC306D44A88B9B353FA /* ext_md5 */ = {
+			isa = PBXGroup;
+			children = (
+				E77ABD31DE984E069DB47233 /* Source Files */,
+				D1378B46BBDE476A8BBC0FD0 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/md5/CMakeLists.txt */,
+			);
+			name = ext_md5;
+			sourceTree = "<group>";
+		};
+		E77ABD31DE984E069DB47233 /* Source Files */ = {
+			isa = PBXGroup;
+			children = (
+				D4F03684A8F44728B4BB0E5C /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/md5/md5.c */,
+			);
+			name = "Source Files";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		11BE48264AD8CE749B9BF620 /* ext_unzip */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BE5FEF15F9D44A4EA0B855C7 /* Build configuration list for PBXNativeTarget "ext_unzip" */;
+			buildPhases = (
+				9A46E31AE1E444F18B353DF3 /* Sources */,
+				4A6715F6B71D45DA806A0419 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ext_unzip;
+			productName = ext_unzip;
+			productReference = 93E247CA71D84E2DBC888654 /* ext_unzip */;
+			productType = "com.apple.product-type.library.static";
+		};
+		26FE290B31B4B2AFC12A488F /* ext_recast */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EE8D43158E7F479E9EB11E26 /* Build configuration list for PBXNativeTarget "ext_recast" */;
+			buildPhases = (
+				6CB38FB2C9CF43C5A86A3EF3 /* Sources */,
+				0CD0784A15C34547855C93F9 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ext_recast;
+			productName = ext_recast;
+			productReference = 9F872E9EB78D46AF9B4E27F4 /* ext_recast */;
+			productType = "com.apple.product-type.library.static";
+		};
+		31B3C7B34585BD2F2CB4D762 /* ext_xxhash */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4A734FDF67484B528CECABDA /* Build configuration list for PBXNativeTarget "ext_xxhash" */;
+			buildPhases = (
+				1CB962C10B654AD298E53E7D /* Sources */,
+				5DB4677AA4154EE98586C648 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ext_xxhash;
+			productName = ext_xxhash;
+			productReference = 587E6FBC68044CD8B4B45059 /* ext_xxhash */;
+			productType = "com.apple.product-type.library.static";
+		};
+		414F2B58E7CBA7FA46DB19BE /* ext_convertUTF */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FB64D432CB8542FE89B99180 /* Build configuration list for PBXNativeTarget "ext_convertUTF" */;
+			buildPhases = (
+				9A434E6178A54445A07D0D0E /* Sources */,
+				3B964C8780A54C37970E5E3E /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ext_convertUTF;
+			productName = ext_convertUTF;
+			productReference = 7F9ECE12963F42CB8DB2DDE4 /* ext_convertUTF */;
+			productType = "com.apple.product-type.library.static";
+		};
+		860C3A18EDCDA7C5DDA89860 /* ext_poly2tri */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 66AA5ECE7B7D42969CA42424 /* Build configuration list for PBXNativeTarget "ext_poly2tri" */;
+			buildPhases = (
+				EA8EFC9D0356474B958D16C9 /* Sources */,
+				6D0068371C50493C907B3AE2 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ext_poly2tri;
+			productName = ext_poly2tri;
+			productReference = 1F5F522D0D654847B131D836 /* ext_poly2tri */;
+			productType = "com.apple.product-type.library.static";
+		};
+		9CD6D081848BA1EB18BC0C1C /* ext_edtaa3func */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0B28D2B54DB84EA7848B86CB /* Build configuration list for PBXNativeTarget "ext_edtaa3func" */;
+			buildPhases = (
+				F121023B735047FB9B80698F /* Sources */,
+				24DE0CEFBC20452DA3D52715 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ext_edtaa3func;
+			productName = ext_edtaa3func;
+			productReference = 4E5BC173B38147C49ADDF17C /* ext_edtaa3func */;
+			productType = "com.apple.product-type.library.static";
+		};
+		B13BEB4DD4C50FD70F9F512F /* ext_md5 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A81C8CCB68B2439CA7C2E685 /* Build configuration list for PBXNativeTarget "ext_md5" */;
+			buildPhases = (
+				F75DB731D2234E9BA6F3C62C /* Sources */,
+				9C819A7F4F134B7EAC5628F4 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ext_md5;
+			productName = ext_md5;
+			productReference = CA697168BF684F8DA1BCF5AC /* ext_md5 */;
+			productType = "com.apple.product-type.library.static";
+		};
+		CD034CFDD7A5A34584FC30DC /* external */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AC5CFB19AD024EE58280BB9F /* Build configuration list for PBXNativeTarget "external" */;
+			buildPhases = (
+				D66CF20C53B04974862F3F45 /* Sources */,
+				3C7A722F2F7A4CEBB60698FA /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				4DE17A0928674BFB85844CFA /* PBXTargetDependency */,
+				0F4254491CAE4A22A69C46AD /* PBXTargetDependency */,
+				3C6A2846522646678751A2EF /* PBXTargetDependency */,
+				20882FF3848E40C1BD42A9A1 /* PBXTargetDependency */,
+				2E70C3308A3E4A409A9CB0FE /* PBXTargetDependency */,
+				657620C020254FBC9B2647D1 /* PBXTargetDependency */,
+				731662E8B8664DFBA02420B9 /* PBXTargetDependency */,
+				AA44CA66B7244731A125805A /* PBXTargetDependency */,
+				3895B5D908474AA8810816EA /* PBXTargetDependency */,
+				17AC2D7D2C8D4ED3BC79D97D /* PBXTargetDependency */,
+				933FF1AD643540A6A78D5909 /* PBXTargetDependency */,
+			);
+			name = external;
+			productName = external;
+			productReference = 0221A09AA260470BA26D6849 /* external */;
+			productType = "com.apple.product-type.library.static";
+		};
+		D6003CEABEAD5087E4109F66 /* ext_clipper */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 769603D6AB4F4BF5A576A9FD /* Build configuration list for PBXNativeTarget "ext_clipper" */;
+			buildPhases = (
+				EF83A7895B7A4E06AAC1A512 /* Sources */,
+				8FD194026FEE4E11BDF96C11 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ext_clipper;
+			productName = ext_clipper;
+			productReference = 534CBD604EF844E9B1C138D6 /* ext_clipper */;
+			productType = "com.apple.product-type.library.static";
+		};
+		F4D8AC35C5608592A5C8194D /* ext_xxtea */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6FFE8D026DB347879034CFBE /* Build configuration list for PBXNativeTarget "ext_xxtea" */;
+			buildPhases = (
+				7F8A7CBCFAD04756B9F7179C /* Sources */,
+				7220371F7DA54E5C82991827 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ext_xxtea;
+			productName = ext_xxtea;
+			productReference = 9D802349CD694CBBAFB04400 /* ext_xxtea */;
+			productType = "com.apple.product-type.library.static";
+		};
+		FBBE7F22798A416F1D1EDD9C /* ext_tinyxml2 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A99AD82CE24141CC87FA1DB0 /* Build configuration list for PBXNativeTarget "ext_tinyxml2" */;
+			buildPhases = (
+				C8355195F7614656A34623C1 /* Sources */,
+				966EA2543DF842C39C4B1975 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ext_tinyxml2;
+			productName = ext_tinyxml2;
+			productReference = 1EA9184B57E14B30A1F6B17E /* ext_tinyxml2 */;
+			productType = "com.apple.product-type.library.static";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		093C863F4BD14CA2B4B3DBF0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1520;
+			};
+			buildConfigurationList = B6ECE06AA92A411D9E39AFB0 /* Build configuration list for PBXProject "external" */;
+			buildSettings = {
+			};
+			buildStyles = (
+				382B78BCCC1445CBA1EA72C8 /* Debug */,
+			);
+			compatibilityVersion = "Xcode 3.2";
+			hasScannedForEncodings = 0;
+			mainGroup = 26DB5CE3292D4190AFD115DC;
+			projectDirPath = "/Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external";
+			projectRoot = "";
+			targets = (
+				962EF2ADD5A6969DFC763B97 /* ALL_BUILD */,
+				D6003CEABEAD5087E4109F66 /* ext_clipper */,
+				414F2B58E7CBA7FA46DB19BE /* ext_convertUTF */,
+				9CD6D081848BA1EB18BC0C1C /* ext_edtaa3func */,
+				B13BEB4DD4C50FD70F9F512F /* ext_md5 */,
+				860C3A18EDCDA7C5DDA89860 /* ext_poly2tri */,
+				26FE290B31B4B2AFC12A488F /* ext_recast */,
+				FBBE7F22798A416F1D1EDD9C /* ext_tinyxml2 */,
+				11BE48264AD8CE749B9BF620 /* ext_unzip */,
+				31B3C7B34585BD2F2CB4D762 /* ext_xxhash */,
+				F4D8AC35C5608592A5C8194D /* ext_xxtea */,
+				CD034CFDD7A5A34584FC30DC /* external */,
+				69DD89D9394901D3153CA320 /* ZERO_CHECK */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		3C0110FC8322DE7E50886E21 = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "# shell script goes here
+exit 0";
+			showEnvVarsInLog = 0;
+		};
+		7502528905E0BB244FC42240 /* Generate CMakeFiles/ALL_BUILD */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "Generate CMakeFiles/ALL_BUILD";
+			outputPaths = (
+"/Users/tanqinyang/Desktop/Kingdom Rush Hacked/build/ios-sim/engine/external/CMakeFiles/ALL_BUILD"			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -e
+if test \"$CONFIGURATION\" = \"Debug\"; then :
+  cd \"/Users/tanqinyang/Desktop/Kingdom Rush Hacked/build/ios-sim/engine/external\"
+  echo Build\\ all\\ projects
+fi
+";
+			showEnvVarsInLog = 0;
+		};
+		9B50530E35CC49C82C2FACCF = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "# shell script goes here
+exit 0";
+			showEnvVarsInLog = 0;
+		};
+		EA936C21772F90DC7B0AE199 /* Generate CMakeFiles/ZERO_CHECK */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "Generate CMakeFiles/ZERO_CHECK";
+			outputPaths = (
+"/Users/tanqinyang/Desktop/Kingdom Rush Hacked/build/ios-sim/engine/external/CMakeFiles/ZERO_CHECK"			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -e
+if test \"$CONFIGURATION\" = \"Debug\"; then :
+  cd \"/Users/tanqinyang/Desktop/Kingdom Rush Hacked/build/ios-sim/engine/external\"
+  make -f /Users/tanqinyang/Desktop/Kingdom\\ Rush\\ Hacked/build/ios-sim/engine/external/CMakeScripts/ReRunCMake.make
+fi
+";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1CB962C10B654AD298E53E7D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C3890C275CD24AFD9E3847BA /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/xxhash/xxhash.c */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6CB38FB2C9CF43C5A86A3EF3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F390F13A855B495999ABB030 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/DebugUtils/DebugDraw.cpp */,
+				DA87217B43DB42F784ACE11E /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/DebugUtils/DetourDebugDraw.cpp */,
+				744DE8D5D66C4152AAC17046 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/Detour/DetourAlloc.cpp */,
+				6728E07EEA514D59950CCDE8 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/Detour/DetourCommon.cpp */,
+				6BB2C9D2A96549E48CC7BF80 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/Detour/DetourNavMesh.cpp */,
+				8D3C581DB2FA46F8B6BF0E47 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/Detour/DetourNavMeshBuilder.cpp */,
+				F0654A41F67B4A9AA559172B /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/Detour/DetourNavMeshQuery.cpp */,
+				20410954FBBE4EEDA568F0A3 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/Detour/DetourNode.cpp */,
+				59E3C3E6F2F6487588BCD538 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/DetourCrowd/DetourCrowd.cpp */,
+				C6E2D0809D6D46E78DC78BE0 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/DetourCrowd/DetourLocalBoundary.cpp */,
+				BD77D3168F5C42E9B3BE543F /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/DetourCrowd/DetourObstacleAvoidance.cpp */,
+				4E3C75C01EC04499BD04B7C8 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/DetourCrowd/DetourPathCorridor.cpp */,
+				0C7B2A005F684E4ABCD18CD2 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/DetourCrowd/DetourPathQueue.cpp */,
+				20079C4BD677466F904150CF /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/DetourCrowd/DetourProximityGrid.cpp */,
+				1A927A3A0B014748BEE7962E /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/DetourTileCache/DetourTileCache.cpp */,
+				5FB8C14142294109B87602C1 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/DetourTileCache/DetourTileCacheBuilder.cpp */,
+				9AA13F0C36EB456E907ADC04 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/fastlz/fastlz.c */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7F8A7CBCFAD04756B9F7179C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C92BF3793EA045E19D2B8C74 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/xxtea/xxtea.cpp */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9A434E6178A54445A07D0D0E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9059467A59B14481A7A73EA5 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/ConvertUTF/ConvertUTF.c */,
+				85AAB0C4ABED4020B890A0F0 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/ConvertUTF/ConvertUTFWrapper.cpp */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9A46E31AE1E444F18B353DF3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4506DFA2EFB9415CA73E6B8A /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/unzip/ioapi.cpp */,
+				3A8941B3CA854E69A28B6CF6 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/unzip/ioapi_mem.cpp */,
+				F07F8FADC35F4A9189393B83 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/unzip/unzip.cpp */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C8355195F7614656A34623C1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				99F3C0894D9244DDA2430AEE /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/tinyxml2/tinyxml2.cpp */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D66CF20C53B04974862F3F45 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1A25AF5EE8E2405A9C3AD87C /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/empty.cpp */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EA8EFC9D0356474B958D16C9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4B74D26392434E71A918585B /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/poly2tri/common/shapes.cc */,
+				F6DD30F3A428495AA701ECBB /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/poly2tri/sweep/advancing_front.cc */,
+				BEB082EC7E33442C83929E7C /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/poly2tri/sweep/cdt.cc */,
+				04FF210847D44943BFBC50EB /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/poly2tri/sweep/sweep.cc */,
+				DA532B7E8FC040A899834D9D /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/poly2tri/sweep/sweep_context.cc */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EF83A7895B7A4E06AAC1A512 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				98EF9B77C8444B638EE83037 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/clipper/clipper.cpp */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F121023B735047FB9B80698F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4EF41FB522ED46D5B81EFA1F /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/edtaa3func/edtaa3func.cpp */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F75DB731D2234E9BA6F3C62C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				657BA68872F5439DAE2527F9 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/md5/md5.c */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		0F4254491CAE4A22A69C46AD /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = FBBE7F22798A416F1D1EDD9C /* ext_tinyxml2 */;
+			targetProxy = A0728ABB18874377B6A76BE1 /* PBXContainerItemProxy */;
+		};
+		17AC2D7D2C8D4ED3BC79D97D /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 11BE48264AD8CE749B9BF620 /* ext_unzip */;
+			targetProxy = B55BB7EA220B46F9BAEC9344 /* PBXContainerItemProxy */;
+		};
+		183BA0C39C1946759507ADDD /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 31B3C7B34585BD2F2CB4D762 /* ext_xxhash */;
+			targetProxy = 066E175ED725459BBD27AF9F /* PBXContainerItemProxy */;
+		};
+		1C358F6330FF4D329845300D /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 26FE290B31B4B2AFC12A488F /* ext_recast */;
+			targetProxy = 732C45DE39EE449C9F385CCC /* PBXContainerItemProxy */;
+		};
+		1FD62F65F5E64B789A307F2E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = CD034CFDD7A5A34584FC30DC /* external */;
+			targetProxy = 429B32094915494086C6A28B /* PBXContainerItemProxy */;
+		};
+		20882FF3848E40C1BD42A9A1 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F4D8AC35C5608592A5C8194D /* ext_xxtea */;
+			targetProxy = 51A0C0C4A6BD45E48FF012C1 /* PBXContainerItemProxy */;
+		};
+		26438A47CF0A40259E7D1089 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D6003CEABEAD5087E4109F66 /* ext_clipper */;
+			targetProxy = 4A605DDE1D0E4E7F9B90ABAA /* PBXContainerItemProxy */;
+		};
+		2E70C3308A3E4A409A9CB0FE /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D6003CEABEAD5087E4109F66 /* ext_clipper */;
+			targetProxy = A4B5875ADE854FD78B4EF13D /* PBXContainerItemProxy */;
+		};
+		37D6E0DA714D40188873B5A0 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = FBBE7F22798A416F1D1EDD9C /* ext_tinyxml2 */;
+			targetProxy = A1D045184E904E9A8E78ED46 /* PBXContainerItemProxy */;
+		};
+		3895B5D908474AA8810816EA /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B13BEB4DD4C50FD70F9F512F /* ext_md5 */;
+			targetProxy = 29EE7EC78A184653A752504D /* PBXContainerItemProxy */;
+		};
+		3C6A2846522646678751A2EF /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 31B3C7B34585BD2F2CB4D762 /* ext_xxhash */;
+			targetProxy = 16034FDE95954EF7B7E36F03 /* PBXContainerItemProxy */;
+		};
+		4261FDF1489C4B449FA64E73 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 69DD89D9394901D3153CA320 /* ZERO_CHECK */;
+			targetProxy = 9CAA9CCFC36E4164A97ACCD2 /* PBXContainerItemProxy */;
+		};
+		4DE17A0928674BFB85844CFA /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 26FE290B31B4B2AFC12A488F /* ext_recast */;
+			targetProxy = E70C37DC176947E9923233D0 /* PBXContainerItemProxy */;
+		};
+		5A00965EA53A4013B38DD30B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 9CD6D081848BA1EB18BC0C1C /* ext_edtaa3func */;
+			targetProxy = 20677D26944349F9AFB36A2C /* PBXContainerItemProxy */;
+		};
+		657620C020254FBC9B2647D1 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 9CD6D081848BA1EB18BC0C1C /* ext_edtaa3func */;
+			targetProxy = F59BB81237AF4E0AA1A561E3 /* PBXContainerItemProxy */;
+		};
+		6D037AEF68ED4F9E9E2CF531 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 11BE48264AD8CE749B9BF620 /* ext_unzip */;
+			targetProxy = 9B58D3323C4A4C329545369B /* PBXContainerItemProxy */;
+		};
+		731662E8B8664DFBA02420B9 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 414F2B58E7CBA7FA46DB19BE /* ext_convertUTF */;
+			targetProxy = 45494A4154B846DF99760AAF /* PBXContainerItemProxy */;
+		};
+		75121C630C8C4659A5146015 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 414F2B58E7CBA7FA46DB19BE /* ext_convertUTF */;
+			targetProxy = F44CCBD3BD774B39B821EC18 /* PBXContainerItemProxy */;
+		};
+		933FF1AD643540A6A78D5909 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 69DD89D9394901D3153CA320 /* ZERO_CHECK */;
+			targetProxy = 2E1DA4AA475C4F1EA7005CFA /* PBXContainerItemProxy */;
+		};
+		AA44CA66B7244731A125805A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 860C3A18EDCDA7C5DDA89860 /* ext_poly2tri */;
+			targetProxy = 8F53A9ADEB2D4F04856EFBAB /* PBXContainerItemProxy */;
+		};
+		BD6E6152FBAB421B904D5488 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F4D8AC35C5608592A5C8194D /* ext_xxtea */;
+			targetProxy = 5E66DD8151A14BD9A8E9B0E5 /* PBXContainerItemProxy */;
+		};
+		BF3C4085F4EE483E84B58D93 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 860C3A18EDCDA7C5DDA89860 /* ext_poly2tri */;
+			targetProxy = 4AB3082065674B50BC5E4AE0 /* PBXContainerItemProxy */;
+		};
+		D625D41D5F984008B255F378 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B13BEB4DD4C50FD70F9F512F /* ext_md5 */;
+			targetProxy = 585D663A063E451AB7C246A2 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		07D21E54EB2F40DE8B039D2A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = x86_64;
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_BUILD_DIR = "/Users/tanqinyang/Desktop/Kingdom Rush Hacked/build/ios-sim/lib/Debug";
+				ENABLE_BITCODE = NO;
+				EXECUTABLE_PREFIX = lib;
+				EXECUTABLE_SUFFIX = .a;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = NO;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = ("\"/Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/cocos/editor-support\"","\"/Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/xxtea/.\"","$(inherited)");
+				INSTALL_PATH = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				LIBRARY_STYLE = STATIC;
+				ONLY_ACTIVE_ARCH = YES;
+				OTHER_CPLUSPLUSFLAGS = " -std=c++11 ";
+				OTHER_LIBTOOLFLAGS = ("");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ext_xxtea;
+				SECTORDER_FLAGS = "";
+				TARGET_TEMP_DIR = "/Users/tanqinyang/Desktop/Kingdom Rush Hacked/build/ios-sim/build/ext_xxtea.build/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Debug;
+		};
+		17F4E87445254DC6A7ADF6A4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = x86_64;
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_BUILD_DIR = "/Users/tanqinyang/Desktop/Kingdom Rush Hacked/build/ios-sim/lib/Debug";
+				ENABLE_BITCODE = NO;
+				EXECUTABLE_PREFIX = lib;
+				EXECUTABLE_SUFFIX = .a;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = NO;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = ("\"/Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/cocos/editor-support\"","\"/Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/edtaa3func/.\"","$(inherited)");
+				INSTALL_PATH = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				LIBRARY_STYLE = STATIC;
+				ONLY_ACTIVE_ARCH = YES;
+				OTHER_CPLUSPLUSFLAGS = " -std=c++11 ";
+				OTHER_LIBTOOLFLAGS = ("");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ext_edtaa3func;
+				SECTORDER_FLAGS = "";
+				TARGET_TEMP_DIR = "/Users/tanqinyang/Desktop/Kingdom Rush Hacked/build/ios-sim/build/ext_edtaa3func.build/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Debug;
+		};
+		311CFF97222C4E7EBC1BFBF9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_LDFLAGS = ("","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ZERO_CHECK;
+				SECTORDER_FLAGS = "";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Debug;
+		};
+		41991C8191F24CD29DDD6064 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = x86_64;
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_BUILD_DIR = "/Users/tanqinyang/Desktop/Kingdom Rush Hacked/build/ios-sim/lib/Debug";
+				ENABLE_BITCODE = NO;
+				EXECUTABLE_PREFIX = lib;
+				EXECUTABLE_SUFFIX = .a;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = NO;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = ("\"/Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/cocos/editor-support\"","\"/Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/poly2tri/..\"","$(inherited)");
+				INSTALL_PATH = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				LIBRARY_STYLE = STATIC;
+				ONLY_ACTIVE_ARCH = YES;
+				OTHER_CPLUSPLUSFLAGS = " -std=c++11 ";
+				OTHER_LIBTOOLFLAGS = ("");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ext_poly2tri;
+				SECTORDER_FLAGS = "";
+				TARGET_TEMP_DIR = "/Users/tanqinyang/Desktop/Kingdom Rush Hacked/build/ios-sim/build/ext_poly2tri.build/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Debug;
+		};
+		678FB5ED387841519846090C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = x86_64;
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_BUILD_DIR = "/Users/tanqinyang/Desktop/Kingdom Rush Hacked/build/ios-sim/lib/Debug";
+				ENABLE_BITCODE = NO;
+				EXECUTABLE_PREFIX = lib;
+				EXECUTABLE_SUFFIX = .a;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = NO;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = ("\"/Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/cocos/editor-support\"","\"/Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/md5/..\"","$(inherited)");
+				INSTALL_PATH = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				LIBRARY_STYLE = STATIC;
+				ONLY_ACTIVE_ARCH = YES;
+				OTHER_CFLAGS = (" ","$(inherited)");
+				OTHER_LIBTOOLFLAGS = ("");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ext_md5;
+				SECTORDER_FLAGS = "";
+				TARGET_TEMP_DIR = "/Users/tanqinyang/Desktop/Kingdom Rush Hacked/build/ios-sim/build/ext_md5.build/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Debug;
+		};
+		71628F0DDC87403FBB74255A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = x86_64;
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_BUILD_DIR = "/Users/tanqinyang/Desktop/Kingdom Rush Hacked/build/ios-sim/lib/Debug";
+				ENABLE_BITCODE = NO;
+				EXECUTABLE_PREFIX = lib;
+				EXECUTABLE_SUFFIX = .a;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = NO;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = ("\"/Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/cocos/editor-support\"","\"/Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/..\"","$(inherited)");
+				INSTALL_PATH = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				LIBRARY_STYLE = STATIC;
+				ONLY_ACTIVE_ARCH = YES;
+				OTHER_CFLAGS = (" ","$(inherited)");
+				OTHER_CPLUSPLUSFLAGS = " -std=c++11 ";
+				OTHER_LIBTOOLFLAGS = ("");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ext_recast;
+				SECTORDER_FLAGS = "";
+				TARGET_TEMP_DIR = "/Users/tanqinyang/Desktop/Kingdom Rush Hacked/build/ios-sim/build/ext_recast.build/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Debug;
+		};
+		73A14489047F4E089F80E109 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = x86_64;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				SDKROOT = iphonesimulator;
+				SYMROOT = "/Users/tanqinyang/Desktop/Kingdom Rush Hacked/build/ios-sim/build";
+			};
+			name = Debug;
+		};
+		7AB1FFB38DD04D23A51EE358 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = x86_64;
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_BUILD_DIR = "/Users/tanqinyang/Desktop/Kingdom Rush Hacked/build/ios-sim/lib/Debug";
+				ENABLE_BITCODE = NO;
+				EXECUTABLE_PREFIX = lib;
+				EXECUTABLE_SUFFIX = .a;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = NO;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = ("\"/Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/cocos/editor-support\"","\"/Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/xxhash/.\"","$(inherited)");
+				INSTALL_PATH = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				LIBRARY_STYLE = STATIC;
+				ONLY_ACTIVE_ARCH = YES;
+				OTHER_CFLAGS = (" ","$(inherited)");
+				OTHER_LIBTOOLFLAGS = ("");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ext_xxhash;
+				SECTORDER_FLAGS = "";
+				TARGET_TEMP_DIR = "/Users/tanqinyang/Desktop/Kingdom Rush Hacked/build/ios-sim/build/ext_xxhash.build/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Debug;
+		};
+		8B906AEB26C14D1FB67F5BED /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_LDFLAGS = ("","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ALL_BUILD;
+				SECTORDER_FLAGS = "";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Debug;
+		};
+		A4A38DEF63E4406E922AEE1E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = x86_64;
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_BUILD_DIR = "/Users/tanqinyang/Desktop/Kingdom Rush Hacked/build/ios-sim/lib/Debug";
+				ENABLE_BITCODE = NO;
+				EXECUTABLE_PREFIX = lib;
+				EXECUTABLE_SUFFIX = .a;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = NO;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = ("\"/Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/cocos/editor-support\"","\"/Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/unzip/.\"","$(inherited)");
+				INSTALL_PATH = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				LIBRARY_STYLE = STATIC;
+				ONLY_ACTIVE_ARCH = YES;
+				OTHER_CPLUSPLUSFLAGS = " -std=c++11 ";
+				OTHER_LIBTOOLFLAGS = ("");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ext_unzip;
+				SECTORDER_FLAGS = "";
+				TARGET_TEMP_DIR = "/Users/tanqinyang/Desktop/Kingdom Rush Hacked/build/ios-sim/build/ext_unzip.build/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Debug;
+		};
+		A8B9801EAC8F4EFDAD1FE17D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = x86_64;
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_BUILD_DIR = "/Users/tanqinyang/Desktop/Kingdom Rush Hacked/build/ios-sim/lib/Debug";
+				ENABLE_BITCODE = NO;
+				EXECUTABLE_PREFIX = lib;
+				EXECUTABLE_SUFFIX = .a;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = NO;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = ("\"/Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/cocos/editor-support\"","\"/Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/clipper/.\"","$(inherited)");
+				INSTALL_PATH = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				LIBRARY_STYLE = STATIC;
+				ONLY_ACTIVE_ARCH = YES;
+				OTHER_CPLUSPLUSFLAGS = " -std=c++11 ";
+				OTHER_LIBTOOLFLAGS = ("");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ext_clipper;
+				SECTORDER_FLAGS = "";
+				TARGET_TEMP_DIR = "/Users/tanqinyang/Desktop/Kingdom Rush Hacked/build/ios-sim/build/ext_clipper.build/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Debug;
+		};
+		B79728A207124DF5924D6626 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = x86_64;
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_BUILD_DIR = "/Users/tanqinyang/Desktop/Kingdom Rush Hacked/build/ios-sim/lib/Debug";
+				ENABLE_BITCODE = NO;
+				EXECUTABLE_PREFIX = lib;
+				EXECUTABLE_SUFFIX = .a;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = NO;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'",LWS_WITH_LIBUV,"$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = ("\"/Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/cocos/editor-support\"","\"/Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/recast/..\"","\"/Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/tinyxml2/.\"","\"/Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/xxhash/.\"","\"/Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/xxtea/.\"","\"/Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/clipper/.\"","\"/Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/edtaa3func/.\"","\"/Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/ConvertUTF/.\"","\"/Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/poly2tri/..\"","\"/Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/md5/..\"","\"/Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/unzip/.\"","$(inherited)");
+				INSTALL_PATH = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				LIBRARY_STYLE = STATIC;
+				ONLY_ACTIVE_ARCH = YES;
+				OTHER_CPLUSPLUSFLAGS = " -std=c++11 ";
+				OTHER_LIBTOOLFLAGS = ("");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = external;
+				SECTORDER_FLAGS = "";
+				SYSTEM_HEADER_SEARCH_PATHS = ("\"/Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/Box2D/include\"","\"/Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/chipmunk/include\"","\"/Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/freetype2/include/ios/freetype2\"","\"/Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/jpeg/include/ios\"","\"/Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/uv/include\"","\"/Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/webp/include/ios\"","\"/Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/bullet/include\"","\"/Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/bullet/include/bullet\"","\"/Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/openssl/include/ios\"","\"/Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/tiff/include/ios\"","\"/Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/websockets/include/ios\"","\"/Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/curl/include/ios\"","\"/Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/png/include/ios\"","$(inherited)");
+				TARGET_TEMP_DIR = "/Users/tanqinyang/Desktop/Kingdom Rush Hacked/build/ios-sim/build/external.build/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Debug;
+		};
+		CF4BBD73F1A74D8C8B9D444B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = x86_64;
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_BUILD_DIR = "/Users/tanqinyang/Desktop/Kingdom Rush Hacked/build/ios-sim/lib/Debug";
+				ENABLE_BITCODE = NO;
+				EXECUTABLE_PREFIX = lib;
+				EXECUTABLE_SUFFIX = .a;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = NO;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = ("\"/Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/cocos/editor-support\"","\"/Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/tinyxml2/.\"","$(inherited)");
+				INSTALL_PATH = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				LIBRARY_STYLE = STATIC;
+				ONLY_ACTIVE_ARCH = YES;
+				OTHER_CPLUSPLUSFLAGS = " -std=c++11 ";
+				OTHER_LIBTOOLFLAGS = ("");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ext_tinyxml2;
+				SECTORDER_FLAGS = "";
+				TARGET_TEMP_DIR = "/Users/tanqinyang/Desktop/Kingdom Rush Hacked/build/ios-sim/build/ext_tinyxml2.build/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Debug;
+		};
+		FA4899C22209468ABC401EE5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = x86_64;
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_BUILD_DIR = "/Users/tanqinyang/Desktop/Kingdom Rush Hacked/build/ios-sim/lib/Debug";
+				ENABLE_BITCODE = NO;
+				EXECUTABLE_PREFIX = lib;
+				EXECUTABLE_SUFFIX = .a;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = NO;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = ("\"/Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/cocos/editor-support\"","\"/Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/ConvertUTF/.\"","$(inherited)");
+				INSTALL_PATH = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				LIBRARY_STYLE = STATIC;
+				ONLY_ACTIVE_ARCH = YES;
+				OTHER_CFLAGS = (" ","$(inherited)");
+				OTHER_CPLUSPLUSFLAGS = " -std=c++11 ";
+				OTHER_LIBTOOLFLAGS = ("");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ext_convertUTF;
+				SECTORDER_FLAGS = "";
+				TARGET_TEMP_DIR = "/Users/tanqinyang/Desktop/Kingdom Rush Hacked/build/ios-sim/build/ext_convertUTF.build/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0B28D2B54DB84EA7848B86CB /* Build configuration list for PBXNativeTarget "ext_edtaa3func" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				17F4E87445254DC6A7ADF6A4 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		4A734FDF67484B528CECABDA /* Build configuration list for PBXNativeTarget "ext_xxhash" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7AB1FFB38DD04D23A51EE358 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		66AA5ECE7B7D42969CA42424 /* Build configuration list for PBXNativeTarget "ext_poly2tri" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				41991C8191F24CD29DDD6064 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		6FFE8D026DB347879034CFBE /* Build configuration list for PBXNativeTarget "ext_xxtea" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				07D21E54EB2F40DE8B039D2A /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		769603D6AB4F4BF5A576A9FD /* Build configuration list for PBXNativeTarget "ext_clipper" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A8B9801EAC8F4EFDAD1FE17D /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A81C8CCB68B2439CA7C2E685 /* Build configuration list for PBXNativeTarget "ext_md5" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				678FB5ED387841519846090C /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A99AD82CE24141CC87FA1DB0 /* Build configuration list for PBXNativeTarget "ext_tinyxml2" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CF4BBD73F1A74D8C8B9D444B /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		AC5CFB19AD024EE58280BB9F /* Build configuration list for PBXNativeTarget "external" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B79728A207124DF5924D6626 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B318ADB32EB54C48BEAB6F2B /* Build configuration list for PBXAggregateTarget "ALL_BUILD" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8B906AEB26C14D1FB67F5BED /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B6ECE06AA92A411D9E39AFB0 /* Build configuration list for PBXProject "external" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				73A14489047F4E089F80E109 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		BE5FEF15F9D44A4EA0B855C7 /* Build configuration list for PBXNativeTarget "ext_unzip" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A4A38DEF63E4406E922AEE1E /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D068FDDE6C4D4ADC9494CE9E /* Build configuration list for PBXAggregateTarget "ZERO_CHECK" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				311CFF97222C4E7EBC1BFBF9 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		EE8D43158E7F479E9EB11E26 /* Build configuration list for PBXNativeTarget "ext_recast" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				71628F0DDC87403FBB74255A /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		FB64D432CB8542FE89B99180 /* Build configuration list for PBXNativeTarget "ext_convertUTF" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FA4899C22209468ABC401EE5 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 093C863F4BD14CA2B4B3DBF0 /* Project object */;
+}

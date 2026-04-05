@@ -1,0 +1,440 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXAggregateTarget section */
+		56C81226D3C9AAE9EBA6EEB3 /* ZERO_CHECK */ = {
+			isa = PBXAggregateTarget;
+			buildConfigurationList = 1303E3E664844804B1E8151D /* Build configuration list for PBXAggregateTarget "ZERO_CHECK" */;
+			buildPhases = (
+				2D99BEED3DF37DA4131008F3 /* Generate CMakeFiles/ZERO_CHECK */,
+			);
+			dependencies = (
+			);
+			name = ZERO_CHECK;
+			productName = ZERO_CHECK;
+		};
+		576007D80EE074D05FF65654 /* ALL_BUILD */ = {
+			isa = PBXAggregateTarget;
+			buildConfigurationList = 3159559FA43D400D9539AF74 /* Build configuration list for PBXAggregateTarget "ALL_BUILD" */;
+			buildPhases = (
+				E7323F3933652AF7446C7B71 /* Generate CMakeFiles/ALL_BUILD */,
+			);
+			dependencies = (
+				BF62240A5E394D0A94172E75 /* PBXTargetDependency */,
+				BFFD5286005846EC93D2E18C /* PBXTargetDependency */,
+			);
+			name = ALL_BUILD;
+			productName = ALL_BUILD;
+		};
+/* End PBXAggregateTarget section */
+
+/* Begin PBXBuildFile section */
+		3763C7BC776440A5B1B2D5FE /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/xxtea/xxtea.cpp */ = {isa = PBXBuildFile; fileRef = F59E8FF82B094BB88D0E10BE /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/xxtea/xxtea.cpp */; };
+		681E1C8E821843A2A29AB161 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/xxtea/CMakeLists.txt */ = {isa = PBXBuildFile; fileRef = 28A16DA9866749A09909DD71 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/xxtea/CMakeLists.txt */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXBuildStyle section */
+		DDEA18F04E764D1B82419B75 /* Debug */ = {
+			isa = PBXBuildStyle;
+			buildSettings = {
+				COPY_PHASE_STRIP = NO;
+			};
+			name = Debug;
+		};
+/* End PBXBuildStyle section */
+
+/* Begin PBXContainerItemProxy section */
+		2DAAD56E84104B2890476700 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F96390AB729F47108980616D /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F4D8AC35C5608592A5C8194D;
+			remoteInfo = ext_xxtea;
+		};
+		C6F4A7224345473CA34EFE8E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F96390AB729F47108980616D /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 56C81226D3C9AAE9EBA6EEB3;
+			remoteInfo = ZERO_CHECK;
+		};
+		ED82AC9123814EB4905366E4 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F96390AB729F47108980616D /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 56C81226D3C9AAE9EBA6EEB3;
+			remoteInfo = ZERO_CHECK;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		28A16DA9866749A09909DD71 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/xxtea/CMakeLists.txt */ = {isa = PBXFileReference; explicitFileType = sourcecode.text; fileEncoding = 4; name = CMakeLists.txt; path = CMakeLists.txt; sourceTree = SOURCE_ROOT; };
+		3B4A9D5581194F57B5DA1671 /* ext_xxtea */ = {isa = PBXFileReference; explicitFileType = archive.ar; path = libext_xxtea.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		B5FF6670F6E246238CA699AD /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/xxtea/CMakeLists.txt */ = {isa = PBXFileReference; explicitFileType = sourcecode.text; fileEncoding = 4; name = CMakeLists.txt; path = CMakeLists.txt; sourceTree = SOURCE_ROOT; };
+		F59E8FF82B094BB88D0E10BE /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/xxtea/xxtea.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = xxtea.cpp; path = xxtea.cpp; sourceTree = SOURCE_ROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		994F279150DF4A5EBFA808DB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		203EE6514BDD4BB5ACDDB604 /* ALL_BUILD */ = {
+			isa = PBXGroup;
+			children = (
+				722D1D9E9FD04063AD0F5DC5 /* CMake Rules */,
+				B5FF6670F6E246238CA699AD /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/xxtea/CMakeLists.txt */,
+			);
+			name = ALL_BUILD;
+			sourceTree = "<group>";
+		};
+		27077D73EB6842ABB8FDC9F8 = {
+			isa = PBXGroup;
+			children = (
+				203EE6514BDD4BB5ACDDB604 /* ALL_BUILD */,
+				C000B2B295B2474BAF82F596 /* External */,
+				B2B239D36DB34D74BBD169BB /* Products */,
+				70AF3D056C0C410EB83C7FFB /* Frameworks */,
+				FC3624B7608048A7A2A472CE /* Resources */,
+			);
+			sourceTree = "<group>";
+		};
+		514749E24E904511B5317C64 /* Source Files */ = {
+			isa = PBXGroup;
+			children = (
+				F59E8FF82B094BB88D0E10BE /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/xxtea/xxtea.cpp */,
+			);
+			name = "Source Files";
+			sourceTree = "<group>";
+		};
+		70AF3D056C0C410EB83C7FFB /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		722D1D9E9FD04063AD0F5DC5 /* CMake Rules */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = "CMake Rules";
+			sourceTree = "<group>";
+		};
+		B2B239D36DB34D74BBD169BB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				3B4A9D5581194F57B5DA1671 /* ext_xxtea */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		C000B2B295B2474BAF82F596 /* External */ = {
+			isa = PBXGroup;
+			children = (
+				FEE5C08501BC4E85B7378E84 /* ext_xxtea */,
+			);
+			name = External;
+			sourceTree = "<group>";
+		};
+		FC3624B7608048A7A2A472CE /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		FEE5C08501BC4E85B7378E84 /* ext_xxtea */ = {
+			isa = PBXGroup;
+			children = (
+				514749E24E904511B5317C64 /* Source Files */,
+				28A16DA9866749A09909DD71 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/xxtea/CMakeLists.txt */,
+			);
+			name = ext_xxtea;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		F4D8AC35C5608592A5C8194D /* ext_xxtea */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4A5ACFB8DBCA46C2B3795666 /* Build configuration list for PBXNativeTarget "ext_xxtea" */;
+			buildPhases = (
+				C0E4E66954A949E785A51D14 /* Sources */,
+				994F279150DF4A5EBFA808DB /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				04B688B220C34EBAA2C7DC1E /* PBXTargetDependency */,
+			);
+			name = ext_xxtea;
+			productName = ext_xxtea;
+			productReference = 3B4A9D5581194F57B5DA1671 /* ext_xxtea */;
+			productType = "com.apple.product-type.library.static";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		F96390AB729F47108980616D /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1520;
+			};
+			buildConfigurationList = CA09260441534CDC841DFAEB /* Build configuration list for PBXProject "xxtea" */;
+			buildSettings = {
+			};
+			buildStyles = (
+				DDEA18F04E764D1B82419B75 /* Debug */,
+			);
+			compatibilityVersion = "Xcode 3.2";
+			hasScannedForEncodings = 0;
+			mainGroup = 27077D73EB6842ABB8FDC9F8;
+			projectDirPath = "/Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/xxtea";
+			projectRoot = "";
+			targets = (
+				576007D80EE074D05FF65654 /* ALL_BUILD */,
+				F4D8AC35C5608592A5C8194D /* ext_xxtea */,
+				56C81226D3C9AAE9EBA6EEB3 /* ZERO_CHECK */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		2D99BEED3DF37DA4131008F3 /* Generate CMakeFiles/ZERO_CHECK */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "Generate CMakeFiles/ZERO_CHECK";
+			outputPaths = (
+"/Users/tanqinyang/Desktop/Kingdom Rush Hacked/build/macos/engine/external/xxtea/CMakeFiles/ZERO_CHECK"			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -e
+if test \"$CONFIGURATION\" = \"Debug\"; then :
+  cd \"/Users/tanqinyang/Desktop/Kingdom Rush Hacked/build/macos/engine/external/xxtea\"
+  make -f /Users/tanqinyang/Desktop/Kingdom\\ Rush\\ Hacked/build/macos/engine/external/xxtea/CMakeScripts/ReRunCMake.make
+fi
+";
+			showEnvVarsInLog = 0;
+		};
+		3C0110FC8322DE7E50886E21 = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "# shell script goes here
+exit 0";
+			showEnvVarsInLog = 0;
+		};
+		9B50530E35CC49C82C2FACCF = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "# shell script goes here
+exit 0";
+			showEnvVarsInLog = 0;
+		};
+		E7323F3933652AF7446C7B71 /* Generate CMakeFiles/ALL_BUILD */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "Generate CMakeFiles/ALL_BUILD";
+			outputPaths = (
+"/Users/tanqinyang/Desktop/Kingdom Rush Hacked/build/macos/engine/external/xxtea/CMakeFiles/ALL_BUILD"			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -e
+if test \"$CONFIGURATION\" = \"Debug\"; then :
+  cd \"/Users/tanqinyang/Desktop/Kingdom Rush Hacked/build/macos/engine/external/xxtea\"
+  echo Build\\ all\\ projects
+fi
+";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C0E4E66954A949E785A51D14 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3763C7BC776440A5B1B2D5FE /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/xxtea/xxtea.cpp */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		04B688B220C34EBAA2C7DC1E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 56C81226D3C9AAE9EBA6EEB3 /* ZERO_CHECK */;
+			targetProxy = ED82AC9123814EB4905366E4 /* PBXContainerItemProxy */;
+		};
+		BF62240A5E394D0A94172E75 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F4D8AC35C5608592A5C8194D /* ext_xxtea */;
+			targetProxy = 2DAAD56E84104B2890476700 /* PBXContainerItemProxy */;
+		};
+		BFFD5286005846EC93D2E18C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 56C81226D3C9AAE9EBA6EEB3 /* ZERO_CHECK */;
+			targetProxy = C6F4A7224345473CA34EFE8E /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		6DEFF959F9D84DD582DF81E8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_BUILD_DIR = "/Users/tanqinyang/Desktop/Kingdom Rush Hacked/build/macos/lib/Debug";
+				EXECUTABLE_PREFIX = lib;
+				EXECUTABLE_SUFFIX = .a;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = ("\"/Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/cocos/editor-support\"","\"/Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/xxtea/.\"","$(inherited)");
+				INSTALL_PATH = "";
+				LIBRARY_STYLE = STATIC;
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_CPLUSPLUSFLAGS = "   '-std=gnu++11' ";
+				OTHER_LIBTOOLFLAGS = ("");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ext_xxtea;
+				SECTORDER_FLAGS = "";
+				TARGET_TEMP_DIR = "/Users/tanqinyang/Desktop/Kingdom Rush Hacked/build/macos/build/ext_xxtea.build/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Debug;
+		};
+		E1C414339F5847BD9664399B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_LDFLAGS = ("","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ZERO_CHECK;
+				SECTORDER_FLAGS = "";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Debug;
+		};
+		E892F2A43DC14D0E8CF79000 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_LDFLAGS = ("","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ALL_BUILD;
+				SECTORDER_FLAGS = "";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Debug;
+		};
+		EF8511ABD2564E25B2B5E7DA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = arm64;
+				SDKROOT = "";
+				SYMROOT = "/Users/tanqinyang/Desktop/Kingdom Rush Hacked/build/macos/build";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1303E3E664844804B1E8151D /* Build configuration list for PBXAggregateTarget "ZERO_CHECK" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E1C414339F5847BD9664399B /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		3159559FA43D400D9539AF74 /* Build configuration list for PBXAggregateTarget "ALL_BUILD" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E892F2A43DC14D0E8CF79000 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		4A5ACFB8DBCA46C2B3795666 /* Build configuration list for PBXNativeTarget "ext_xxtea" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6DEFF959F9D84DD582DF81E8 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		CA09260441534CDC841DFAEB /* Build configuration list for PBXProject "xxtea" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EF8511ABD2564E25B2B5E7DA /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = F96390AB729F47108980616D /* Project object */;
+}

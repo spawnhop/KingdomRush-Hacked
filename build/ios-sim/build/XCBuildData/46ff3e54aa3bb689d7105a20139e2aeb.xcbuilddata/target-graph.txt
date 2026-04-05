@@ -1,0 +1,49 @@
+Target dependency graph (14 targets)
+Target 'KingdomRush' in project 'KingdomRush'
+➜ Explicit dependency on target 'cocos2d' in project 'KingdomRush'
+➜ Explicit dependency on target 'external' in project 'KingdomRush'
+➜ Explicit dependency on target 'ext_recast' in project 'KingdomRush'
+➜ Explicit dependency on target 'ext_tinyxml2' in project 'KingdomRush'
+➜ Explicit dependency on target 'ext_xxhash' in project 'KingdomRush'
+➜ Explicit dependency on target 'ext_xxtea' in project 'KingdomRush'
+➜ Explicit dependency on target 'ext_clipper' in project 'KingdomRush'
+➜ Explicit dependency on target 'ext_edtaa3func' in project 'KingdomRush'
+➜ Explicit dependency on target 'ext_convertUTF' in project 'KingdomRush'
+➜ Explicit dependency on target 'ext_poly2tri' in project 'KingdomRush'
+➜ Explicit dependency on target 'ext_md5' in project 'KingdomRush'
+➜ Explicit dependency on target 'ext_unzip' in project 'KingdomRush'
+➜ Explicit dependency on target 'ZERO_CHECK' in project 'KingdomRush'
+Target 'ZERO_CHECK' in project 'KingdomRush' (no dependencies)
+Target 'cocos2d' in project 'KingdomRush'
+➜ Explicit dependency on target 'external' in project 'KingdomRush'
+➜ Explicit dependency on target 'ext_recast' in project 'KingdomRush'
+➜ Explicit dependency on target 'ext_tinyxml2' in project 'KingdomRush'
+➜ Explicit dependency on target 'ext_xxhash' in project 'KingdomRush'
+➜ Explicit dependency on target 'ext_xxtea' in project 'KingdomRush'
+➜ Explicit dependency on target 'ext_clipper' in project 'KingdomRush'
+➜ Explicit dependency on target 'ext_edtaa3func' in project 'KingdomRush'
+➜ Explicit dependency on target 'ext_convertUTF' in project 'KingdomRush'
+➜ Explicit dependency on target 'ext_poly2tri' in project 'KingdomRush'
+➜ Explicit dependency on target 'ext_md5' in project 'KingdomRush'
+➜ Explicit dependency on target 'ext_unzip' in project 'KingdomRush'
+Target 'external' in project 'KingdomRush'
+➜ Explicit dependency on target 'ext_recast' in project 'KingdomRush'
+➜ Explicit dependency on target 'ext_tinyxml2' in project 'KingdomRush'
+➜ Explicit dependency on target 'ext_xxhash' in project 'KingdomRush'
+➜ Explicit dependency on target 'ext_xxtea' in project 'KingdomRush'
+➜ Explicit dependency on target 'ext_clipper' in project 'KingdomRush'
+➜ Explicit dependency on target 'ext_edtaa3func' in project 'KingdomRush'
+➜ Explicit dependency on target 'ext_convertUTF' in project 'KingdomRush'
+➜ Explicit dependency on target 'ext_poly2tri' in project 'KingdomRush'
+➜ Explicit dependency on target 'ext_md5' in project 'KingdomRush'
+➜ Explicit dependency on target 'ext_unzip' in project 'KingdomRush'
+Target 'ext_unzip' in project 'KingdomRush' (no dependencies)
+Target 'ext_md5' in project 'KingdomRush' (no dependencies)
+Target 'ext_poly2tri' in project 'KingdomRush' (no dependencies)
+Target 'ext_convertUTF' in project 'KingdomRush' (no dependencies)
+Target 'ext_edtaa3func' in project 'KingdomRush' (no dependencies)
+Target 'ext_clipper' in project 'KingdomRush' (no dependencies)
+Target 'ext_xxtea' in project 'KingdomRush' (no dependencies)
+Target 'ext_xxhash' in project 'KingdomRush' (no dependencies)
+Target 'ext_tinyxml2' in project 'KingdomRush' (no dependencies)
+Target 'ext_recast' in project 'KingdomRush' (no dependencies)

@@ -1,0 +1,448 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXAggregateTarget section */
+		69DD89D9394901D3153CA320 /* ZERO_CHECK */ = {
+			isa = PBXAggregateTarget;
+			buildConfigurationList = 5F65AE88DAD047A3810B0D8E /* Build configuration list for PBXAggregateTarget "ZERO_CHECK" */;
+			buildPhases = (
+				A55310C7C2CECA5C26EE8CDF /* Generate CMakeFiles/ZERO_CHECK */,
+			);
+			dependencies = (
+			);
+			name = ZERO_CHECK;
+			productName = ZERO_CHECK;
+		};
+		962EF2ADD5A6969DFC763B97 /* ALL_BUILD */ = {
+			isa = PBXAggregateTarget;
+			buildConfigurationList = 5956A52E86974605B2829B2A /* Build configuration list for PBXAggregateTarget "ALL_BUILD" */;
+			buildPhases = (
+				AB82A43B18D74987CD010845 /* Generate CMakeFiles/ALL_BUILD */,
+			);
+			dependencies = (
+				09AAACCDA2324FC4812D585C /* PBXTargetDependency */,
+				B383E6CA758241CA8D4EC4ED /* PBXTargetDependency */,
+			);
+			name = ALL_BUILD;
+			productName = ALL_BUILD;
+		};
+/* End PBXAggregateTarget section */
+
+/* Begin PBXBuildFile section */
+		17A9BFB0D2F641AF871C4225 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/ConvertUTF/CMakeLists.txt */ = {isa = PBXBuildFile; fileRef = 397241BD95F547639B741D32 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/ConvertUTF/CMakeLists.txt */; };
+		2DE9938E3B2D43C4BC7D8A05 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/ConvertUTF/ConvertUTFWrapper.cpp */ = {isa = PBXBuildFile; fileRef = 010F91AEE1C3473BBAE7F15C /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/ConvertUTF/ConvertUTFWrapper.cpp */; };
+		818B59DA4A9842B7A766AA93 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/ConvertUTF/ConvertUTF.c */ = {isa = PBXBuildFile; fileRef = 1F91513E65584B4FA214EEF1 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/ConvertUTF/ConvertUTF.c */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXBuildStyle section */
+		CBBEB46171BC45A2949FCC60 /* Debug */ = {
+			isa = PBXBuildStyle;
+			buildSettings = {
+				COPY_PHASE_STRIP = NO;
+			};
+			name = Debug;
+		};
+/* End PBXBuildStyle section */
+
+/* Begin PBXContainerItemProxy section */
+		011F98EFC37644D3B012BA1B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 86D480C372134E7799E71718 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 414F2B58E7CBA7FA46DB19BE;
+			remoteInfo = ext_convertUTF;
+		};
+		1B7C11D24DF749B9A52D88C3 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 86D480C372134E7799E71718 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 69DD89D9394901D3153CA320;
+			remoteInfo = ZERO_CHECK;
+		};
+		822E2613F67B4622B4748E05 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 86D480C372134E7799E71718 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 69DD89D9394901D3153CA320;
+			remoteInfo = ZERO_CHECK;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		010F91AEE1C3473BBAE7F15C /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/ConvertUTF/ConvertUTFWrapper.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = ConvertUTFWrapper.cpp; path = ConvertUTFWrapper.cpp; sourceTree = SOURCE_ROOT; };
+		1F91513E65584B4FA214EEF1 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/ConvertUTF/ConvertUTF.c */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.c; fileEncoding = 4; name = ConvertUTF.c; path = ConvertUTF.c; sourceTree = SOURCE_ROOT; };
+		397241BD95F547639B741D32 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/ConvertUTF/CMakeLists.txt */ = {isa = PBXFileReference; explicitFileType = sourcecode.text; fileEncoding = 4; name = CMakeLists.txt; path = CMakeLists.txt; sourceTree = SOURCE_ROOT; };
+		4B9FF148817D4138A7E09F3E /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/ConvertUTF/CMakeLists.txt */ = {isa = PBXFileReference; explicitFileType = sourcecode.text; fileEncoding = 4; name = CMakeLists.txt; path = CMakeLists.txt; sourceTree = SOURCE_ROOT; };
+		B351B21C968445CD9C8782A2 /* ext_convertUTF */ = {isa = PBXFileReference; explicitFileType = archive.ar; path = libext_convertUTF.a; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1FE856AEBCAD4B309604EFBD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		38A7536C4DB641979050E6E1 /* ext_convertUTF */ = {
+			isa = PBXGroup;
+			children = (
+				E5AEEDABC0F64043839743FE /* Source Files */,
+				397241BD95F547639B741D32 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/ConvertUTF/CMakeLists.txt */,
+			);
+			name = ext_convertUTF;
+			sourceTree = "<group>";
+		};
+		4046C0268D4A4A13B1672B41 = {
+			isa = PBXGroup;
+			children = (
+				B52FB6B7EB4F489482498DDC /* ALL_BUILD */,
+				627C3C1297534C6A9774B8C4 /* External */,
+				A5F298D0C6B9437A9D51D3DE /* Products */,
+				CFD37DFAC6964FF9AEF77A68 /* Frameworks */,
+				B0C71604DDFB4EC59723E22E /* Resources */,
+			);
+			sourceTree = "<group>";
+		};
+		627C3C1297534C6A9774B8C4 /* External */ = {
+			isa = PBXGroup;
+			children = (
+				38A7536C4DB641979050E6E1 /* ext_convertUTF */,
+			);
+			name = External;
+			sourceTree = "<group>";
+		};
+		A5F298D0C6B9437A9D51D3DE /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B351B21C968445CD9C8782A2 /* ext_convertUTF */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		B0C71604DDFB4EC59723E22E /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		B52FB6B7EB4F489482498DDC /* ALL_BUILD */ = {
+			isa = PBXGroup;
+			children = (
+				BEA0092EFF334D2C994E8EC7 /* CMake Rules */,
+				4B9FF148817D4138A7E09F3E /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/ConvertUTF/CMakeLists.txt */,
+			);
+			name = ALL_BUILD;
+			sourceTree = "<group>";
+		};
+		BEA0092EFF334D2C994E8EC7 /* CMake Rules */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = "CMake Rules";
+			sourceTree = "<group>";
+		};
+		CFD37DFAC6964FF9AEF77A68 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		E5AEEDABC0F64043839743FE /* Source Files */ = {
+			isa = PBXGroup;
+			children = (
+				1F91513E65584B4FA214EEF1 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/ConvertUTF/ConvertUTF.c */,
+				010F91AEE1C3473BBAE7F15C /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/ConvertUTF/ConvertUTFWrapper.cpp */,
+			);
+			name = "Source Files";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		414F2B58E7CBA7FA46DB19BE /* ext_convertUTF */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3FEB76652937446286DE256F /* Build configuration list for PBXNativeTarget "ext_convertUTF" */;
+			buildPhases = (
+				46DF865785E64FEDB8B455A3 /* Sources */,
+				1FE856AEBCAD4B309604EFBD /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				1D7D7238343946F7A63D6A0D /* PBXTargetDependency */,
+			);
+			name = ext_convertUTF;
+			productName = ext_convertUTF;
+			productReference = B351B21C968445CD9C8782A2 /* ext_convertUTF */;
+			productType = "com.apple.product-type.library.static";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		86D480C372134E7799E71718 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1520;
+			};
+			buildConfigurationList = B08594F5769E436CBF3E6661 /* Build configuration list for PBXProject "convertUTF" */;
+			buildSettings = {
+			};
+			buildStyles = (
+				CBBEB46171BC45A2949FCC60 /* Debug */,
+			);
+			compatibilityVersion = "Xcode 3.2";
+			hasScannedForEncodings = 0;
+			mainGroup = 4046C0268D4A4A13B1672B41;
+			projectDirPath = "/Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/ConvertUTF";
+			projectRoot = "";
+			targets = (
+				962EF2ADD5A6969DFC763B97 /* ALL_BUILD */,
+				414F2B58E7CBA7FA46DB19BE /* ext_convertUTF */,
+				69DD89D9394901D3153CA320 /* ZERO_CHECK */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		3C0110FC8322DE7E50886E21 = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "# shell script goes here
+exit 0";
+			showEnvVarsInLog = 0;
+		};
+		9B50530E35CC49C82C2FACCF = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "# shell script goes here
+exit 0";
+			showEnvVarsInLog = 0;
+		};
+		A55310C7C2CECA5C26EE8CDF /* Generate CMakeFiles/ZERO_CHECK */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "Generate CMakeFiles/ZERO_CHECK";
+			outputPaths = (
+"/Users/tanqinyang/Desktop/Kingdom Rush Hacked/build/ios-sim/engine/external/ConvertUTF/CMakeFiles/ZERO_CHECK"			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -e
+if test \"$CONFIGURATION\" = \"Debug\"; then :
+  cd \"/Users/tanqinyang/Desktop/Kingdom Rush Hacked/build/ios-sim/engine/external/ConvertUTF\"
+  make -f /Users/tanqinyang/Desktop/Kingdom\\ Rush\\ Hacked/build/ios-sim/engine/external/ConvertUTF/CMakeScripts/ReRunCMake.make
+fi
+";
+			showEnvVarsInLog = 0;
+		};
+		AB82A43B18D74987CD010845 /* Generate CMakeFiles/ALL_BUILD */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "Generate CMakeFiles/ALL_BUILD";
+			outputPaths = (
+"/Users/tanqinyang/Desktop/Kingdom Rush Hacked/build/ios-sim/engine/external/ConvertUTF/CMakeFiles/ALL_BUILD"			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -e
+if test \"$CONFIGURATION\" = \"Debug\"; then :
+  cd \"/Users/tanqinyang/Desktop/Kingdom Rush Hacked/build/ios-sim/engine/external/ConvertUTF\"
+  echo Build\\ all\\ projects
+fi
+";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		46DF865785E64FEDB8B455A3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				818B59DA4A9842B7A766AA93 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/ConvertUTF/ConvertUTF.c */,
+				2DE9938E3B2D43C4BC7D8A05 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/ConvertUTF/ConvertUTFWrapper.cpp */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		09AAACCDA2324FC4812D585C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 414F2B58E7CBA7FA46DB19BE /* ext_convertUTF */;
+			targetProxy = 011F98EFC37644D3B012BA1B /* PBXContainerItemProxy */;
+		};
+		1D7D7238343946F7A63D6A0D /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 69DD89D9394901D3153CA320 /* ZERO_CHECK */;
+			targetProxy = 822E2613F67B4622B4748E05 /* PBXContainerItemProxy */;
+		};
+		B383E6CA758241CA8D4EC4ED /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 69DD89D9394901D3153CA320 /* ZERO_CHECK */;
+			targetProxy = 1B7C11D24DF749B9A52D88C3 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		2DA84655CC4F4F598801AD57 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = x86_64;
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_BUILD_DIR = "/Users/tanqinyang/Desktop/Kingdom Rush Hacked/build/ios-sim/lib/Debug";
+				ENABLE_BITCODE = NO;
+				EXECUTABLE_PREFIX = lib;
+				EXECUTABLE_SUFFIX = .a;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = NO;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = ("\"/Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/cocos/editor-support\"","\"/Users/tanqinyang/Desktop/Kingdom Rush Hacked/cocos2d/external/ConvertUTF/.\"","$(inherited)");
+				INSTALL_PATH = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				LIBRARY_STYLE = STATIC;
+				ONLY_ACTIVE_ARCH = YES;
+				OTHER_CFLAGS = (" ","$(inherited)");
+				OTHER_CPLUSPLUSFLAGS = " -std=c++11 ";
+				OTHER_LIBTOOLFLAGS = ("");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ext_convertUTF;
+				SECTORDER_FLAGS = "";
+				TARGET_TEMP_DIR = "/Users/tanqinyang/Desktop/Kingdom Rush Hacked/build/ios-sim/build/ext_convertUTF.build/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Debug;
+		};
+		B7EF973B094E496FB308C4DB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_LDFLAGS = ("","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ZERO_CHECK;
+				SECTORDER_FLAGS = "";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Debug;
+		};
+		D51F1202D3FA425C871EA5B0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = x86_64;
+				IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+				SDKROOT = iphonesimulator;
+				SYMROOT = "/Users/tanqinyang/Desktop/Kingdom Rush Hacked/build/ios-sim/build";
+			};
+			name = Debug;
+		};
+		DDBED15647F9457E8F125865 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_LDFLAGS = ("","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ALL_BUILD;
+				SECTORDER_FLAGS = "";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3FEB76652937446286DE256F /* Build configuration list for PBXNativeTarget "ext_convertUTF" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2DA84655CC4F4F598801AD57 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		5956A52E86974605B2829B2A /* Build configuration list for PBXAggregateTarget "ALL_BUILD" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DDBED15647F9457E8F125865 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		5F65AE88DAD047A3810B0D8E /* Build configuration list for PBXAggregateTarget "ZERO_CHECK" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B7EF973B094E496FB308C4DB /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B08594F5769E436CBF3E6661 /* Build configuration list for PBXProject "convertUTF" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D51F1202D3FA425C871EA5B0 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 86D480C372134E7799E71718 /* Project object */;
+}

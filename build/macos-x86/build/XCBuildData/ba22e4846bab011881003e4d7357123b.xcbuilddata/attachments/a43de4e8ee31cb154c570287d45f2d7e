@@ -1,0 +1,7 @@
+#!/bin/sh
+set -e
+if test "$CONFIGURATION" = "Debug"; then :
+  cd "/Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/build/macos-x86"
+  make -f /Users/tanqinyang/Desktop/Kingdom\ Rush\ Hacked-backup-20260404-123217/build/macos-x86/CMakeScripts/ReRunCMake.make
+fi
+

@@ -1,0 +1,17 @@
+dependencies: \
+  /Users/tanqinyang/Desktop/Kingdom\ Rush\ Hacked/cocos2d/cocos/math/MathUtil.cpp \
+  /Users/tanqinyang/Desktop/Kingdom\ Rush\ Hacked/cocos2d/cocos/math/MathUtil.h \
+  /Users/tanqinyang/Desktop/Kingdom\ Rush\ Hacked/cocos2d/cocos/math/CCMathBase.h \
+  /Users/tanqinyang/Desktop/Kingdom\ Rush\ Hacked/cocos2d/cocos/platform/CCPlatformMacros.h \
+  /Users/tanqinyang/Desktop/Kingdom\ Rush\ Hacked/cocos2d/cocos/base/ccConfig.h \
+  /Users/tanqinyang/Desktop/Kingdom\ Rush\ Hacked/cocos2d/cocos/platform/CCPlatformConfig.h \
+  /Users/tanqinyang/Desktop/Kingdom\ Rush\ Hacked/cocos2d/cocos/platform/CCPlatformDefine.h \
+  /Users/tanqinyang/Desktop/Kingdom\ Rush\ Hacked/cocos2d/cocos/platform/ios/CCPlatformDefine-ios.h \
+  /Users/tanqinyang/Desktop/Kingdom\ Rush\ Hacked/cocos2d/cocos/base/ccMacros.h \
+  /Users/tanqinyang/Desktop/Kingdom\ Rush\ Hacked/cocos2d/cocos/base/CCConsole.h \
+  /Users/tanqinyang/Desktop/Kingdom\ Rush\ Hacked/cocos2d/cocos/base/CCRef.h \
+  /Users/tanqinyang/Desktop/Kingdom\ Rush\ Hacked/cocos2d/cocos/platform/CCStdC.h \
+  /Users/tanqinyang/Desktop/Kingdom\ Rush\ Hacked/cocos2d/cocos/platform/ios/CCStdC-ios.h \
+  /Users/tanqinyang/Desktop/Kingdom\ Rush\ Hacked/cocos2d/cocos/base/ccRandom.h \
+  /Users/tanqinyang/Desktop/Kingdom\ Rush\ Hacked/cocos2d/cocos/math/MathUtilSSE.inl \
+  /Users/tanqinyang/Desktop/Kingdom\ Rush\ Hacked/cocos2d/cocos/math/MathUtil.inl

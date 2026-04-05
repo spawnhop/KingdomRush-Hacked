@@ -1,0 +1,441 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXAggregateTarget section */
+		29BADA897234D777C7055749 /* ZERO_CHECK */ = {
+			isa = PBXAggregateTarget;
+			buildConfigurationList = 8E2E1EFA701A44C3A0237418 /* Build configuration list for PBXAggregateTarget "ZERO_CHECK" */;
+			buildPhases = (
+				F6199D852778C2F802EBBE00 /* Generate CMakeFiles/ZERO_CHECK */,
+			);
+			dependencies = (
+			);
+			name = ZERO_CHECK;
+			productName = ZERO_CHECK;
+		};
+		E6C851C1FA3CC403ED8AA5C0 /* ALL_BUILD */ = {
+			isa = PBXAggregateTarget;
+			buildConfigurationList = E211F4389F4C41D8B946E58F /* Build configuration list for PBXAggregateTarget "ALL_BUILD" */;
+			buildPhases = (
+				3303B678BC1D5C2A1603CBE4 /* Generate CMakeFiles/ALL_BUILD */,
+			);
+			dependencies = (
+				5D54877BACEB4E73A3CD5D6B /* PBXTargetDependency */,
+				9661683B916044A7BFD7B737 /* PBXTargetDependency */,
+			);
+			name = ALL_BUILD;
+			productName = ALL_BUILD;
+		};
+/* End PBXAggregateTarget section */
+
+/* Begin PBXBuildFile section */
+		51900BE73EBF415A810CF20A /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/clipper/CMakeLists.txt */ = {isa = PBXBuildFile; fileRef = 9EC5FFABD8E54ED9B5134367 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/clipper/CMakeLists.txt */; };
+		63F78424CEE04177B654B98F /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/clipper/clipper.cpp */ = {isa = PBXBuildFile; fileRef = 943EC0DF5AC84A3BB3A512B6 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/clipper/clipper.cpp */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXBuildStyle section */
+		4861117FA42A4B839D0D34C5 /* Debug */ = {
+			isa = PBXBuildStyle;
+			buildSettings = {
+				COPY_PHASE_STRIP = NO;
+			};
+			name = Debug;
+		};
+/* End PBXBuildStyle section */
+
+/* Begin PBXContainerItemProxy section */
+		B3AF48E61AB346199E8042EB /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C4DED107A34A4658A8AD1FD1 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D6003CEABEAD5087E4109F66;
+			remoteInfo = ext_clipper;
+		};
+		BDB5B4B5A2FE43BA834ACD55 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C4DED107A34A4658A8AD1FD1 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 29BADA897234D777C7055749;
+			remoteInfo = ZERO_CHECK;
+		};
+		C86E6F8A6360460380AB9C38 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C4DED107A34A4658A8AD1FD1 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 29BADA897234D777C7055749;
+			remoteInfo = ZERO_CHECK;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		4D7DD4306D954E028631DF41 /* ext_clipper */ = {isa = PBXFileReference; explicitFileType = archive.ar; path = libext_clipper.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		943EC0DF5AC84A3BB3A512B6 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/clipper/clipper.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = clipper.cpp; path = clipper.cpp; sourceTree = SOURCE_ROOT; };
+		9EC5FFABD8E54ED9B5134367 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/clipper/CMakeLists.txt */ = {isa = PBXFileReference; explicitFileType = sourcecode.text; fileEncoding = 4; name = CMakeLists.txt; path = CMakeLists.txt; sourceTree = SOURCE_ROOT; };
+		B30EF1FF7CE1429AB3021DE2 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/clipper/CMakeLists.txt */ = {isa = PBXFileReference; explicitFileType = sourcecode.text; fileEncoding = 4; name = CMakeLists.txt; path = CMakeLists.txt; sourceTree = SOURCE_ROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		0CEF08CBA5C7432BB557785A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		318AE6631475437BABD430C5 /* CMake Rules */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = "CMake Rules";
+			sourceTree = "<group>";
+		};
+		3DF062207F1D4A83A6B37454 /* Source Files */ = {
+			isa = PBXGroup;
+			children = (
+				943EC0DF5AC84A3BB3A512B6 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/clipper/clipper.cpp */,
+			);
+			name = "Source Files";
+			sourceTree = "<group>";
+		};
+		4EC1533727AB467AB1FD859B /* ALL_BUILD */ = {
+			isa = PBXGroup;
+			children = (
+				318AE6631475437BABD430C5 /* CMake Rules */,
+				B30EF1FF7CE1429AB3021DE2 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/clipper/CMakeLists.txt */,
+			);
+			name = ALL_BUILD;
+			sourceTree = "<group>";
+		};
+		5A5A0E46500D482FB174FDA7 /* ext_clipper */ = {
+			isa = PBXGroup;
+			children = (
+				3DF062207F1D4A83A6B37454 /* Source Files */,
+				9EC5FFABD8E54ED9B5134367 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/clipper/CMakeLists.txt */,
+			);
+			name = ext_clipper;
+			sourceTree = "<group>";
+		};
+		6D7583CB71FE4FEAAC1FE1C1 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		A026D26F328445A29220356D /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				4D7DD4306D954E028631DF41 /* ext_clipper */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A617459B55D54579BF5D43C9 /* External */ = {
+			isa = PBXGroup;
+			children = (
+				5A5A0E46500D482FB174FDA7 /* ext_clipper */,
+			);
+			name = External;
+			sourceTree = "<group>";
+		};
+		B8E60D56E097441CB94C8637 = {
+			isa = PBXGroup;
+			children = (
+				4EC1533727AB467AB1FD859B /* ALL_BUILD */,
+				A617459B55D54579BF5D43C9 /* External */,
+				A026D26F328445A29220356D /* Products */,
+				6D7583CB71FE4FEAAC1FE1C1 /* Frameworks */,
+				BEF1E0B3561A4408B80D2FB4 /* Resources */,
+			);
+			sourceTree = "<group>";
+		};
+		BEF1E0B3561A4408B80D2FB4 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D6003CEABEAD5087E4109F66 /* ext_clipper */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 05FDC7C87C7B49D4BE3742D7 /* Build configuration list for PBXNativeTarget "ext_clipper" */;
+			buildPhases = (
+				A43B5BE0776A4F3385ABC076 /* Sources */,
+				0CEF08CBA5C7432BB557785A /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				96246E451CA44497963CC217 /* PBXTargetDependency */,
+			);
+			name = ext_clipper;
+			productName = ext_clipper;
+			productReference = 4D7DD4306D954E028631DF41 /* ext_clipper */;
+			productType = "com.apple.product-type.library.static";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		C4DED107A34A4658A8AD1FD1 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2640;
+			};
+			buildConfigurationList = 9CDE95884F4F412393266E45 /* Build configuration list for PBXProject "clipper" */;
+			buildSettings = {
+			};
+			buildStyles = (
+				4861117FA42A4B839D0D34C5 /* Debug */,
+			);
+			compatibilityVersion = "Xcode 3.2";
+			hasScannedForEncodings = 0;
+			mainGroup = B8E60D56E097441CB94C8637;
+			projectDirPath = "/Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/clipper";
+			projectRoot = "";
+			targets = (
+				E6C851C1FA3CC403ED8AA5C0 /* ALL_BUILD */,
+				D6003CEABEAD5087E4109F66 /* ext_clipper */,
+				29BADA897234D777C7055749 /* ZERO_CHECK */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		3303B678BC1D5C2A1603CBE4 /* Generate CMakeFiles/ALL_BUILD */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "Generate CMakeFiles/ALL_BUILD";
+			outputPaths = (
+"/Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/build/macos-x86/engine/external/clipper/CMakeFiles/ALL_BUILD"			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -e
+if test \"$CONFIGURATION\" = \"Debug\"; then :
+  cd \"/Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/build/macos-x86/engine/external/clipper\"
+  echo Build\\ all\\ projects
+fi
+";
+			showEnvVarsInLog = 0;
+		};
+		3C0110FC8322DE7E50886E21 = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "# shell script goes here
+exit 0";
+			showEnvVarsInLog = 0;
+		};
+		9B50530E35CC49C82C2FACCF = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "# shell script goes here
+exit 0";
+			showEnvVarsInLog = 0;
+		};
+		F6199D852778C2F802EBBE00 /* Generate CMakeFiles/ZERO_CHECK */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "Generate CMakeFiles/ZERO_CHECK";
+			outputPaths = (
+"/Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/build/macos-x86/engine/external/clipper/CMakeFiles/ZERO_CHECK"			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -e
+if test \"$CONFIGURATION\" = \"Debug\"; then :
+  cd \"/Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/build/macos-x86/engine/external/clipper\"
+  make -f /Users/tanqinyang/Desktop/Kingdom\\ Rush\\ Hacked-backup-20260404-123217/build/macos-x86/engine/external/clipper/CMakeScripts/ReRunCMake.make
+fi
+";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A43B5BE0776A4F3385ABC076 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				63F78424CEE04177B654B98F /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/clipper/clipper.cpp */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		5D54877BACEB4E73A3CD5D6B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D6003CEABEAD5087E4109F66 /* ext_clipper */;
+			targetProxy = B3AF48E61AB346199E8042EB /* PBXContainerItemProxy */;
+		};
+		96246E451CA44497963CC217 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 29BADA897234D777C7055749 /* ZERO_CHECK */;
+			targetProxy = C86E6F8A6360460380AB9C38 /* PBXContainerItemProxy */;
+		};
+		9661683B916044A7BFD7B737 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 29BADA897234D777C7055749 /* ZERO_CHECK */;
+			targetProxy = BDB5B4B5A2FE43BA834ACD55 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		42E2192B52074E2788B094E4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_LDFLAGS = ("","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ALL_BUILD;
+				SECTORDER_FLAGS = "";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Debug;
+		};
+		DABD1E31DDCB48D0B3AD43FA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = x86_64;
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_BUILD_DIR = "/Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/build/macos-x86/lib/Debug";
+				EXECUTABLE_PREFIX = lib;
+				EXECUTABLE_SUFFIX = .a;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = ("\"/Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/cocos/editor-support\"","\"/Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/clipper/.\"","$(inherited)");
+				INSTALL_PATH = "";
+				LIBRARY_STYLE = STATIC;
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_CPLUSPLUSFLAGS = " -std=c++11    '-std=gnu++11' ";
+				OTHER_LIBTOOLFLAGS = ("");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ext_clipper;
+				SECTORDER_FLAGS = "";
+				TARGET_TEMP_DIR = "/Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/build/macos-x86/build/ext_clipper.build/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Debug;
+		};
+		E09717B070B744D59AE237EE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = x86_64;
+				MACOSX_DEPLOYMENT_TARGET = 26.3;
+				SDKROOT = "";
+				SYMROOT = "/Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/build/macos-x86/build";
+			};
+			name = Debug;
+		};
+		E366C70915784F6487B75B28 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_LDFLAGS = ("","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ZERO_CHECK;
+				SECTORDER_FLAGS = "";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		05FDC7C87C7B49D4BE3742D7 /* Build configuration list for PBXNativeTarget "ext_clipper" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DABD1E31DDCB48D0B3AD43FA /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		8E2E1EFA701A44C3A0237418 /* Build configuration list for PBXAggregateTarget "ZERO_CHECK" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E366C70915784F6487B75B28 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		9CDE95884F4F412393266E45 /* Build configuration list for PBXProject "clipper" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E09717B070B744D59AE237EE /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E211F4389F4C41D8B946E58F /* Build configuration list for PBXAggregateTarget "ALL_BUILD" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				42E2192B52074E2788B094E4 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = C4DED107A34A4658A8AD1FD1 /* Project object */;
+}

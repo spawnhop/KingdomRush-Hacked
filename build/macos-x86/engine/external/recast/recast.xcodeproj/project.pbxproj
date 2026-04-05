@@ -1,0 +1,506 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXAggregateTarget section */
+		29BADA897234D777C7055749 /* ZERO_CHECK */ = {
+			isa = PBXAggregateTarget;
+			buildConfigurationList = 58176D6495F743309978665A /* Build configuration list for PBXAggregateTarget "ZERO_CHECK" */;
+			buildPhases = (
+				FD68083F68C4AC843A71AD67 /* Generate CMakeFiles/ZERO_CHECK */,
+			);
+			dependencies = (
+			);
+			name = ZERO_CHECK;
+			productName = ZERO_CHECK;
+		};
+		E6C851C1FA3CC403ED8AA5C0 /* ALL_BUILD */ = {
+			isa = PBXAggregateTarget;
+			buildConfigurationList = 3B22024556494ECE80D6D75E /* Build configuration list for PBXAggregateTarget "ALL_BUILD" */;
+			buildPhases = (
+				A8396DC568EBDCAE4402AFF5 /* Generate CMakeFiles/ALL_BUILD */,
+			);
+			dependencies = (
+				E8B98BAB3EFF4824A9C6211B /* PBXTargetDependency */,
+				82F80381DCF54FC5AB81C8EF /* PBXTargetDependency */,
+			);
+			name = ALL_BUILD;
+			productName = ALL_BUILD;
+		};
+/* End PBXAggregateTarget section */
+
+/* Begin PBXBuildFile section */
+		0C1DA4F28AE84720BBA33D51 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/Detour/DetourCommon.cpp */ = {isa = PBXBuildFile; fileRef = 34F1080A50D94E979C194A33 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/Detour/DetourCommon.cpp */; };
+		30B4FF22BF454B7FB92E8890 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/DetourCrowd/DetourPathQueue.cpp */ = {isa = PBXBuildFile; fileRef = 7DE4B03F7C924A33B2EA581D /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/DetourCrowd/DetourPathQueue.cpp */; };
+		3823DF72CDF641069C1873AF /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/DetourCrowd/DetourLocalBoundary.cpp */ = {isa = PBXBuildFile; fileRef = A20248D1630F4010BFE3C832 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/DetourCrowd/DetourLocalBoundary.cpp */; };
+		3FFD6F875B6F4D55BB5138B9 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/DetourCrowd/DetourPathCorridor.cpp */ = {isa = PBXBuildFile; fileRef = 808EC7C3E7934B64A728E135 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/DetourCrowd/DetourPathCorridor.cpp */; };
+		49DA573DCEAA404D9E02804A /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/DebugUtils/DetourDebugDraw.cpp */ = {isa = PBXBuildFile; fileRef = 10A331BF61D441BABC78DEBD /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/DebugUtils/DetourDebugDraw.cpp */; };
+		511101B5BF944B8991526C95 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/fastlz/fastlz.c */ = {isa = PBXBuildFile; fileRef = A138AC92D43E4597BC7FEFC9 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/fastlz/fastlz.c */; };
+		5922BE6973FB4352B8AC464F /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/Detour/DetourNavMesh.cpp */ = {isa = PBXBuildFile; fileRef = 2ACB29577828491B850A8FD7 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/Detour/DetourNavMesh.cpp */; };
+		978C73672E174B05844E90AA /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/DetourTileCache/DetourTileCacheBuilder.cpp */ = {isa = PBXBuildFile; fileRef = 4F1E427E47654600906A1A98 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/DetourTileCache/DetourTileCacheBuilder.cpp */; };
+		98B49CCF0E8D49B883ADCB5B /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/DetourCrowd/DetourCrowd.cpp */ = {isa = PBXBuildFile; fileRef = 1FF455B51CA8497788954F79 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/DetourCrowd/DetourCrowd.cpp */; };
+		9BDFBEE8B8244CDCACED3A2C /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/Detour/DetourNavMeshBuilder.cpp */ = {isa = PBXBuildFile; fileRef = EE6860A4309C44FEA6DDE35F /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/Detour/DetourNavMeshBuilder.cpp */; };
+		A423A67173074AC3ABDCD8DA /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/Detour/DetourNavMeshQuery.cpp */ = {isa = PBXBuildFile; fileRef = 6B9FE668B261470791783672 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/Detour/DetourNavMeshQuery.cpp */; };
+		B4E17228C1F04D3EB4A1CD46 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/Detour/DetourNode.cpp */ = {isa = PBXBuildFile; fileRef = 8F6B371B203A4B2B97DAFA7C /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/Detour/DetourNode.cpp */; };
+		C19F9976DF474A55AB2D525A /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/DetourTileCache/DetourTileCache.cpp */ = {isa = PBXBuildFile; fileRef = 158C707B90494D7EAF8E162D /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/DetourTileCache/DetourTileCache.cpp */; };
+		D28AA6A80BFE462686174BDA /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/CMakeLists.txt */ = {isa = PBXBuildFile; fileRef = 2C8A3550CC0540A4886613F9 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/CMakeLists.txt */; };
+		DF96E42400234FA58C8FF3C3 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/DebugUtils/DebugDraw.cpp */ = {isa = PBXBuildFile; fileRef = DFC144912F854AD0AE9737E6 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/DebugUtils/DebugDraw.cpp */; };
+		F057ED2E41AF40EB9F47492C /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/DetourCrowd/DetourProximityGrid.cpp */ = {isa = PBXBuildFile; fileRef = BA2BF38F29D748D9A607FA30 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/DetourCrowd/DetourProximityGrid.cpp */; };
+		F4314118FFC4462292E82043 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/Detour/DetourAlloc.cpp */ = {isa = PBXBuildFile; fileRef = D65B085EE2AD4C6E9C16E6C9 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/Detour/DetourAlloc.cpp */; };
+		F8812855CCFF4FC2AD31DEAA /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/DetourCrowd/DetourObstacleAvoidance.cpp */ = {isa = PBXBuildFile; fileRef = DFF9BD09266C4D5BAC35D256 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/DetourCrowd/DetourObstacleAvoidance.cpp */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXBuildStyle section */
+		B00B4FE32BE0403EBFDCD7A8 /* Debug */ = {
+			isa = PBXBuildStyle;
+			buildSettings = {
+				COPY_PHASE_STRIP = NO;
+			};
+			name = Debug;
+		};
+/* End PBXBuildStyle section */
+
+/* Begin PBXContainerItemProxy section */
+		6BD2C49726274958A2B38C5B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E475831AFAA4490A9686524C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 29BADA897234D777C7055749;
+			remoteInfo = ZERO_CHECK;
+		};
+		917738691A904AF8A258A37C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E475831AFAA4490A9686524C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 26FE290B31B4B2AFC12A488F;
+			remoteInfo = ext_recast;
+		};
+		F1DFB2AE70444A17B6B9AD8E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E475831AFAA4490A9686524C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 29BADA897234D777C7055749;
+			remoteInfo = ZERO_CHECK;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		10A331BF61D441BABC78DEBD /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/DebugUtils/DetourDebugDraw.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = DetourDebugDraw.cpp; path = DebugUtils/DetourDebugDraw.cpp; sourceTree = SOURCE_ROOT; };
+		12B01927C56D41168DA91803 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/CMakeLists.txt */ = {isa = PBXFileReference; explicitFileType = sourcecode.text; fileEncoding = 4; name = CMakeLists.txt; path = CMakeLists.txt; sourceTree = SOURCE_ROOT; };
+		158C707B90494D7EAF8E162D /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/DetourTileCache/DetourTileCache.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = DetourTileCache.cpp; path = DetourTileCache/DetourTileCache.cpp; sourceTree = SOURCE_ROOT; };
+		1FF455B51CA8497788954F79 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/DetourCrowd/DetourCrowd.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = DetourCrowd.cpp; path = DetourCrowd/DetourCrowd.cpp; sourceTree = SOURCE_ROOT; };
+		2ACB29577828491B850A8FD7 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/Detour/DetourNavMesh.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = DetourNavMesh.cpp; path = Detour/DetourNavMesh.cpp; sourceTree = SOURCE_ROOT; };
+		2C8A3550CC0540A4886613F9 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/CMakeLists.txt */ = {isa = PBXFileReference; explicitFileType = sourcecode.text; fileEncoding = 4; name = CMakeLists.txt; path = CMakeLists.txt; sourceTree = SOURCE_ROOT; };
+		34F1080A50D94E979C194A33 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/Detour/DetourCommon.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = DetourCommon.cpp; path = Detour/DetourCommon.cpp; sourceTree = SOURCE_ROOT; };
+		4F1E427E47654600906A1A98 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/DetourTileCache/DetourTileCacheBuilder.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = DetourTileCacheBuilder.cpp; path = DetourTileCache/DetourTileCacheBuilder.cpp; sourceTree = SOURCE_ROOT; };
+		6B9FE668B261470791783672 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/Detour/DetourNavMeshQuery.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = DetourNavMeshQuery.cpp; path = Detour/DetourNavMeshQuery.cpp; sourceTree = SOURCE_ROOT; };
+		7DE4B03F7C924A33B2EA581D /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/DetourCrowd/DetourPathQueue.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = DetourPathQueue.cpp; path = DetourCrowd/DetourPathQueue.cpp; sourceTree = SOURCE_ROOT; };
+		808EC7C3E7934B64A728E135 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/DetourCrowd/DetourPathCorridor.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = DetourPathCorridor.cpp; path = DetourCrowd/DetourPathCorridor.cpp; sourceTree = SOURCE_ROOT; };
+		8F6B371B203A4B2B97DAFA7C /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/Detour/DetourNode.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = DetourNode.cpp; path = Detour/DetourNode.cpp; sourceTree = SOURCE_ROOT; };
+		A138AC92D43E4597BC7FEFC9 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/fastlz/fastlz.c */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.c; fileEncoding = 4; name = fastlz.c; path = fastlz/fastlz.c; sourceTree = SOURCE_ROOT; };
+		A20248D1630F4010BFE3C832 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/DetourCrowd/DetourLocalBoundary.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = DetourLocalBoundary.cpp; path = DetourCrowd/DetourLocalBoundary.cpp; sourceTree = SOURCE_ROOT; };
+		BA2BF38F29D748D9A607FA30 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/DetourCrowd/DetourProximityGrid.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = DetourProximityGrid.cpp; path = DetourCrowd/DetourProximityGrid.cpp; sourceTree = SOURCE_ROOT; };
+		D65B085EE2AD4C6E9C16E6C9 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/Detour/DetourAlloc.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = DetourAlloc.cpp; path = Detour/DetourAlloc.cpp; sourceTree = SOURCE_ROOT; };
+		DFC144912F854AD0AE9737E6 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/DebugUtils/DebugDraw.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = DebugDraw.cpp; path = DebugUtils/DebugDraw.cpp; sourceTree = SOURCE_ROOT; };
+		DFF9BD09266C4D5BAC35D256 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/DetourCrowd/DetourObstacleAvoidance.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = DetourObstacleAvoidance.cpp; path = DetourCrowd/DetourObstacleAvoidance.cpp; sourceTree = SOURCE_ROOT; };
+		EBC12C9C6362471AB246C959 /* ext_recast */ = {isa = PBXFileReference; explicitFileType = archive.ar; path = libext_recast.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		EE6860A4309C44FEA6DDE35F /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/Detour/DetourNavMeshBuilder.cpp */ = {isa = PBXFileReference; explicitFileType = sourcecode.cpp.cpp; fileEncoding = 4; name = DetourNavMeshBuilder.cpp; path = Detour/DetourNavMeshBuilder.cpp; sourceTree = SOURCE_ROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		0C36B52C669F4D7286C4F82E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		023E0C98D92F44A89118F96F = {
+			isa = PBXGroup;
+			children = (
+				E5E6804D12EA4F2C9982E9CD /* ALL_BUILD */,
+				4951C39B3C9C4357BE51B791 /* External */,
+				7CCCEC4B8C2C4CB696A66367 /* Products */,
+				507A07BA7FD94B7E9740407A /* Frameworks */,
+				D195FBC723984EE6A761845C /* Resources */,
+			);
+			sourceTree = "<group>";
+		};
+		4951C39B3C9C4357BE51B791 /* External */ = {
+			isa = PBXGroup;
+			children = (
+				ABD47DC7D0CF417796CCA615 /* ext_recast */,
+			);
+			name = External;
+			sourceTree = "<group>";
+		};
+		507A07BA7FD94B7E9740407A /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		7CCCEC4B8C2C4CB696A66367 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				EBC12C9C6362471AB246C959 /* ext_recast */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		929A071843FE46299184181D /* CMake Rules */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = "CMake Rules";
+			sourceTree = "<group>";
+		};
+		ABD47DC7D0CF417796CCA615 /* ext_recast */ = {
+			isa = PBXGroup;
+			children = (
+				EDFD10058584467D9BB482C3 /* Source Files */,
+				2C8A3550CC0540A4886613F9 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/CMakeLists.txt */,
+			);
+			name = ext_recast;
+			sourceTree = "<group>";
+		};
+		D195FBC723984EE6A761845C /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		E5E6804D12EA4F2C9982E9CD /* ALL_BUILD */ = {
+			isa = PBXGroup;
+			children = (
+				929A071843FE46299184181D /* CMake Rules */,
+				12B01927C56D41168DA91803 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/CMakeLists.txt */,
+			);
+			name = ALL_BUILD;
+			sourceTree = "<group>";
+		};
+		EDFD10058584467D9BB482C3 /* Source Files */ = {
+			isa = PBXGroup;
+			children = (
+				DFC144912F854AD0AE9737E6 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/DebugUtils/DebugDraw.cpp */,
+				10A331BF61D441BABC78DEBD /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/DebugUtils/DetourDebugDraw.cpp */,
+				D65B085EE2AD4C6E9C16E6C9 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/Detour/DetourAlloc.cpp */,
+				34F1080A50D94E979C194A33 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/Detour/DetourCommon.cpp */,
+				2ACB29577828491B850A8FD7 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/Detour/DetourNavMesh.cpp */,
+				EE6860A4309C44FEA6DDE35F /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/Detour/DetourNavMeshBuilder.cpp */,
+				6B9FE668B261470791783672 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/Detour/DetourNavMeshQuery.cpp */,
+				8F6B371B203A4B2B97DAFA7C /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/Detour/DetourNode.cpp */,
+				1FF455B51CA8497788954F79 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/DetourCrowd/DetourCrowd.cpp */,
+				A20248D1630F4010BFE3C832 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/DetourCrowd/DetourLocalBoundary.cpp */,
+				DFF9BD09266C4D5BAC35D256 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/DetourCrowd/DetourObstacleAvoidance.cpp */,
+				808EC7C3E7934B64A728E135 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/DetourCrowd/DetourPathCorridor.cpp */,
+				7DE4B03F7C924A33B2EA581D /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/DetourCrowd/DetourPathQueue.cpp */,
+				BA2BF38F29D748D9A607FA30 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/DetourCrowd/DetourProximityGrid.cpp */,
+				158C707B90494D7EAF8E162D /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/DetourTileCache/DetourTileCache.cpp */,
+				4F1E427E47654600906A1A98 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/DetourTileCache/DetourTileCacheBuilder.cpp */,
+				A138AC92D43E4597BC7FEFC9 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/fastlz/fastlz.c */,
+			);
+			name = "Source Files";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		26FE290B31B4B2AFC12A488F /* ext_recast */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C30302ACFBC34FCDA62211B0 /* Build configuration list for PBXNativeTarget "ext_recast" */;
+			buildPhases = (
+				C86AF846755A451CAAAC7274 /* Sources */,
+				0C36B52C669F4D7286C4F82E /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D65547F3CE7B4F609E04641C /* PBXTargetDependency */,
+			);
+			name = ext_recast;
+			productName = ext_recast;
+			productReference = EBC12C9C6362471AB246C959 /* ext_recast */;
+			productType = "com.apple.product-type.library.static";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E475831AFAA4490A9686524C /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2640;
+			};
+			buildConfigurationList = A799AAB9F59E4600BB2DE682 /* Build configuration list for PBXProject "recast" */;
+			buildSettings = {
+			};
+			buildStyles = (
+				B00B4FE32BE0403EBFDCD7A8 /* Debug */,
+			);
+			compatibilityVersion = "Xcode 3.2";
+			hasScannedForEncodings = 0;
+			mainGroup = 023E0C98D92F44A89118F96F;
+			projectDirPath = "/Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast";
+			projectRoot = "";
+			targets = (
+				E6C851C1FA3CC403ED8AA5C0 /* ALL_BUILD */,
+				26FE290B31B4B2AFC12A488F /* ext_recast */,
+				29BADA897234D777C7055749 /* ZERO_CHECK */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		3C0110FC8322DE7E50886E21 = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "# shell script goes here
+exit 0";
+			showEnvVarsInLog = 0;
+		};
+		9B50530E35CC49C82C2FACCF = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "# shell script goes here
+exit 0";
+			showEnvVarsInLog = 0;
+		};
+		A8396DC568EBDCAE4402AFF5 /* Generate CMakeFiles/ALL_BUILD */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "Generate CMakeFiles/ALL_BUILD";
+			outputPaths = (
+"/Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/build/macos-x86/engine/external/recast/CMakeFiles/ALL_BUILD"			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -e
+if test \"$CONFIGURATION\" = \"Debug\"; then :
+  cd \"/Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/build/macos-x86/engine/external/recast\"
+  echo Build\\ all\\ projects
+fi
+";
+			showEnvVarsInLog = 0;
+		};
+		FD68083F68C4AC843A71AD67 /* Generate CMakeFiles/ZERO_CHECK */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "Generate CMakeFiles/ZERO_CHECK";
+			outputPaths = (
+"/Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/build/macos-x86/engine/external/recast/CMakeFiles/ZERO_CHECK"			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -e
+if test \"$CONFIGURATION\" = \"Debug\"; then :
+  cd \"/Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/build/macos-x86/engine/external/recast\"
+  make -f /Users/tanqinyang/Desktop/Kingdom\\ Rush\\ Hacked-backup-20260404-123217/build/macos-x86/engine/external/recast/CMakeScripts/ReRunCMake.make
+fi
+";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C86AF846755A451CAAAC7274 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DF96E42400234FA58C8FF3C3 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/DebugUtils/DebugDraw.cpp */,
+				49DA573DCEAA404D9E02804A /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/DebugUtils/DetourDebugDraw.cpp */,
+				F4314118FFC4462292E82043 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/Detour/DetourAlloc.cpp */,
+				0C1DA4F28AE84720BBA33D51 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/Detour/DetourCommon.cpp */,
+				5922BE6973FB4352B8AC464F /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/Detour/DetourNavMesh.cpp */,
+				9BDFBEE8B8244CDCACED3A2C /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/Detour/DetourNavMeshBuilder.cpp */,
+				A423A67173074AC3ABDCD8DA /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/Detour/DetourNavMeshQuery.cpp */,
+				B4E17228C1F04D3EB4A1CD46 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/Detour/DetourNode.cpp */,
+				98B49CCF0E8D49B883ADCB5B /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/DetourCrowd/DetourCrowd.cpp */,
+				3823DF72CDF641069C1873AF /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/DetourCrowd/DetourLocalBoundary.cpp */,
+				F8812855CCFF4FC2AD31DEAA /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/DetourCrowd/DetourObstacleAvoidance.cpp */,
+				3FFD6F875B6F4D55BB5138B9 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/DetourCrowd/DetourPathCorridor.cpp */,
+				30B4FF22BF454B7FB92E8890 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/DetourCrowd/DetourPathQueue.cpp */,
+				F057ED2E41AF40EB9F47492C /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/DetourCrowd/DetourProximityGrid.cpp */,
+				C19F9976DF474A55AB2D525A /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/DetourTileCache/DetourTileCache.cpp */,
+				978C73672E174B05844E90AA /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/DetourTileCache/DetourTileCacheBuilder.cpp */,
+				511101B5BF944B8991526C95 /* /Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/fastlz/fastlz.c */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		82F80381DCF54FC5AB81C8EF /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 29BADA897234D777C7055749 /* ZERO_CHECK */;
+			targetProxy = 6BD2C49726274958A2B38C5B /* PBXContainerItemProxy */;
+		};
+		D65547F3CE7B4F609E04641C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 29BADA897234D777C7055749 /* ZERO_CHECK */;
+			targetProxy = F1DFB2AE70444A17B6B9AD8E /* PBXContainerItemProxy */;
+		};
+		E8B98BAB3EFF4824A9C6211B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 26FE290B31B4B2AFC12A488F /* ext_recast */;
+			targetProxy = 917738691A904AF8A258A37C /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		2810245E0F804080A9B85CF0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_LDFLAGS = ("","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ZERO_CHECK;
+				SECTORDER_FLAGS = "";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Debug;
+		};
+		3D562174DBCC4686B60E619C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = x86_64;
+				MACOSX_DEPLOYMENT_TARGET = 26.3;
+				SDKROOT = "";
+				SYMROOT = "/Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/build/macos-x86/build";
+			};
+			name = Debug;
+		};
+		52A388690CB448E1A4C105E2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = x86_64;
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_BUILD_DIR = "/Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/build/macos-x86/lib/Debug";
+				EXECUTABLE_PREFIX = lib;
+				EXECUTABLE_SUFFIX = .a;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = ("\"/Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/cocos/editor-support\"","\"/Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/cocos2d/external/recast/..\"","$(inherited)");
+				INSTALL_PATH = "";
+				LIBRARY_STYLE = STATIC;
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_CFLAGS = ("   '-std=gnu99' ","$(inherited)");
+				OTHER_CPLUSPLUSFLAGS = " -std=c++11    '-std=gnu++11' ";
+				OTHER_LIBTOOLFLAGS = ("");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ext_recast;
+				SECTORDER_FLAGS = "";
+				TARGET_TEMP_DIR = "/Users/tanqinyang/Desktop/Kingdom Rush Hacked-backup-20260404-123217/build/macos-x86/build/ext_recast.build/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Debug;
+		};
+		BD856368A5A54109BB2EAF11 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_LDFLAGS = ("","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ALL_BUILD;
+				SECTORDER_FLAGS = "";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3B22024556494ECE80D6D75E /* Build configuration list for PBXAggregateTarget "ALL_BUILD" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BD856368A5A54109BB2EAF11 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		58176D6495F743309978665A /* Build configuration list for PBXAggregateTarget "ZERO_CHECK" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2810245E0F804080A9B85CF0 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A799AAB9F59E4600BB2DE682 /* Build configuration list for PBXProject "recast" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3D562174DBCC4686B60E619C /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C30302ACFBC34FCDA62211B0 /* Build configuration list for PBXNativeTarget "ext_recast" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				52A388690CB448E1A4C105E2 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = E475831AFAA4490A9686524C /* Project object */;
+}

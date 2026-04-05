@@ -1,0 +1,34 @@
+dependencies: \
+  /Users/tanqinyang/Desktop/Kingdom\ Rush\ Hacked/cocos2d/cocos/editor-support/spine/Bone.c \
+  /Users/tanqinyang/Desktop/Kingdom\ Rush\ Hacked/cocos2d/cocos/editor-support/spine/Bone.h \
+  /Users/tanqinyang/Desktop/Kingdom\ Rush\ Hacked/cocos2d/cocos/editor-support/spine/dll.h \
+  /Users/tanqinyang/Desktop/Kingdom\ Rush\ Hacked/cocos2d/cocos/editor-support/spine/BoneData.h \
+  /Users/tanqinyang/Desktop/Kingdom\ Rush\ Hacked/cocos2d/cocos/editor-support/spine/extension.h \
+  /Users/tanqinyang/Desktop/Kingdom\ Rush\ Hacked/cocos2d/cocos/editor-support/spine/Skeleton.h \
+  /Users/tanqinyang/Desktop/Kingdom\ Rush\ Hacked/cocos2d/cocos/editor-support/spine/SkeletonData.h \
+  /Users/tanqinyang/Desktop/Kingdom\ Rush\ Hacked/cocos2d/cocos/editor-support/spine/SlotData.h \
+  /Users/tanqinyang/Desktop/Kingdom\ Rush\ Hacked/cocos2d/cocos/editor-support/spine/Color.h \
+  /Users/tanqinyang/Desktop/Kingdom\ Rush\ Hacked/cocos2d/cocos/editor-support/spine/Skin.h \
+  /Users/tanqinyang/Desktop/Kingdom\ Rush\ Hacked/cocos2d/cocos/editor-support/spine/Attachment.h \
+  /Users/tanqinyang/Desktop/Kingdom\ Rush\ Hacked/cocos2d/cocos/editor-support/spine/EventData.h \
+  /Users/tanqinyang/Desktop/Kingdom\ Rush\ Hacked/cocos2d/cocos/editor-support/spine/Animation.h \
+  /Users/tanqinyang/Desktop/Kingdom\ Rush\ Hacked/cocos2d/cocos/editor-support/spine/Event.h \
+  /Users/tanqinyang/Desktop/Kingdom\ Rush\ Hacked/cocos2d/cocos/editor-support/spine/IkConstraintData.h \
+  /Users/tanqinyang/Desktop/Kingdom\ Rush\ Hacked/cocos2d/cocos/editor-support/spine/TransformConstraintData.h \
+  /Users/tanqinyang/Desktop/Kingdom\ Rush\ Hacked/cocos2d/cocos/editor-support/spine/PathConstraintData.h \
+  /Users/tanqinyang/Desktop/Kingdom\ Rush\ Hacked/cocos2d/cocos/editor-support/spine/Slot.h \
+  /Users/tanqinyang/Desktop/Kingdom\ Rush\ Hacked/cocos2d/cocos/editor-support/spine/IkConstraint.h \
+  /Users/tanqinyang/Desktop/Kingdom\ Rush\ Hacked/cocos2d/cocos/editor-support/spine/TransformConstraint.h \
+  /Users/tanqinyang/Desktop/Kingdom\ Rush\ Hacked/cocos2d/cocos/editor-support/spine/PathConstraint.h \
+  /Users/tanqinyang/Desktop/Kingdom\ Rush\ Hacked/cocos2d/cocos/editor-support/spine/PathAttachment.h \
+  /Users/tanqinyang/Desktop/Kingdom\ Rush\ Hacked/cocos2d/cocos/editor-support/spine/VertexAttachment.h \
+  /Users/tanqinyang/Desktop/Kingdom\ Rush\ Hacked/cocos2d/cocos/editor-support/spine/Atlas.h \
+  /Users/tanqinyang/Desktop/Kingdom\ Rush\ Hacked/cocos2d/cocos/editor-support/spine/AttachmentLoader.h \
+  /Users/tanqinyang/Desktop/Kingdom\ Rush\ Hacked/cocos2d/cocos/editor-support/spine/RegionAttachment.h \
+  /Users/tanqinyang/Desktop/Kingdom\ Rush\ Hacked/cocos2d/cocos/editor-support/spine/MeshAttachment.h \
+  /Users/tanqinyang/Desktop/Kingdom\ Rush\ Hacked/cocos2d/cocos/editor-support/spine/BoundingBoxAttachment.h \
+  /Users/tanqinyang/Desktop/Kingdom\ Rush\ Hacked/cocos2d/cocos/editor-support/spine/ClippingAttachment.h \
+  /Users/tanqinyang/Desktop/Kingdom\ Rush\ Hacked/cocos2d/cocos/editor-support/spine/PointAttachment.h \
+  /Users/tanqinyang/Desktop/Kingdom\ Rush\ Hacked/cocos2d/cocos/editor-support/spine/AnimationState.h \
+  /Users/tanqinyang/Desktop/Kingdom\ Rush\ Hacked/cocos2d/cocos/editor-support/spine/AnimationStateData.h \
+  /Users/tanqinyang/Desktop/Kingdom\ Rush\ Hacked/cocos2d/cocos/editor-support/spine/Array.h
