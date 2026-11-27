@@ -1,0 +1,19 @@
+# Unity-generated caches, local settings and build output
+!/Assets/
+!/Assets/**
+/.vscode/
+/.idea/
+/Library/
+/Temp/
+/Logs/
+/UserSettings/
+/MemoryCaptures/
+/Recordings/
+/obj/
+/Build/
+/Builds/
+/TestResults/
+*.csproj
+*.sln
+*.slnx
+.vs/
